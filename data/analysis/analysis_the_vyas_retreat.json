@@ -1,0 +1,102 @@
+{
+  "name": "The Vyas Retreat",
+  "url": "https://vyasretreat.com/",
+  "page_title": "The Vyas Retreat - Maharishi Ayurveda For Perfect Health & Higher States of Consciousness",
+  "meta_description": "",
+  "scripts": [
+    "https://vyasretreat.com/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+    "https://vyasretreat.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+    "https://vyasretreat.com/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.min.js?ver=2.7.0-wc.9.9.5",
+    "https://vyasretreat.com/wp-content/plugins/woocommerce/assets/js/frontend/add-to-cart.min.js?ver=9.9.5",
+    "https://vyasretreat.com/wp-content/plugins/woocommerce/assets/js/js-cookie/js.cookie.min.js?ver=2.1.4-wc.9.9.5",
+    "https://vyasretreat.com/wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.min.js?ver=9.9.5",
+    "https://vyasretreat.com/wp-content/themes/mesmerize/assets/js/woo.js?ver=1.6.145",
+    "https://www.googletagmanager.com/gtag/js?id=UA-178007092-1",
+    "https://vyasretreat.com/wp-content/plugins/mesmerize-companion/theme-data/mesmerize/assets/js/companion.bundle.min.js?ver=1.6.157",
+    "https://vyasretreat.com/wp-content/plugins/click-to-chat-for-whatsapp/new/inc/assets/js/app.js?ver=4.25",
+    "https://vyasretreat.com/wp-content/plugins/coblocks/dist/js/coblocks-animation.js?ver=3.1.16",
+    "https://vyasretreat.com/wp-content/plugins/coblocks/dist/js/vendors/tiny-swiper.js?ver=3.1.16",
+    "https://vyasretreat.com/wp-content/plugins/coblocks/dist/js/coblocks-tinyswiper-initializer.js?ver=3.1.16",
+    "https://ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js?ver=1.2.74.0",
+    "https://vyasretreat.com/wp-content/plugins/mailoptin/src/core/src/assets/js/mailoptin.min.js?ver=1.2.74.0",
+    "https://vyasretreat.com/wp-content/plugins/wpc-name-your-price/assets/js/frontend.js?ver=2.1.8",
+    "https://vyasretreat.com/wp-includes/js/imagesloaded.min.js?ver=5.0.0",
+    "https://vyasretreat.com/wp-includes/js/masonry.min.js?ver=4.2.2",
+    "https://vyasretreat.com/wp-content/themes/mesmerize/assets/js/theme.bundle.min.js?ver=1.0.43",
+    "https://vyasretreat.com/wp-content/themes/highlight/assets/js/theme-child.js",
+    "https://vyasretreat.com/wp-content/plugins/woocommerce/assets/js/sourcebuster/sourcebuster.min.js?ver=9.9.5",
+    "https://vyasretreat.com/wp-content/plugins/woocommerce/assets/js/frontend/order-attribution.min.js?ver=9.9.5",
+    "https://vyasretreat.com/wp-content/plugins/woocommerce/assets/js/frontend/cart-fragments.min.js?ver=9.9.5",
+    "https://vyasretreat.com/wp-content/plugins/mailchimp-for-wp/assets/js/forms.js?ver=4.10.5"
+  ],
+  "api_endpoints": [],
+  "data_sources": [
+    {
+      "variable": "t",
+      "data_preview": "{supportTests:e,timestamp:(new Date).valueOf()}"
+    },
+    {
+      "variable": "_wpemojiSettings",
+      "data_preview": "{\"baseUrl\":\"https:\\/\\/s.w.org\\/images\\/core\\/emoji\\/15.1.0\\/72x72\\/\",\"ext\":\".png\",\"svgUrl\":\"https:\\/\\/s.w.org\\/images\\/core\\/emoji\\/15.1.0\\/svg\\/\",\"svgExt\":\".svg\",\"source\":{\"concatemoji\":\"https:\\/\\/vy..."
+    },
+    {
+      "variable": "wc_add_to_cart_params",
+      "data_preview": "{\"ajax_url\":\"\\/wp-admin\\/admin-ajax.php\",\"wc_ajax_url\":\"\\/?wc-ajax=%%endpoint%%\",\"i18n_view_cart\":\"View cart\",\"cart_url\":\"https:\\/\\/vyasretreat.com\\/cart\\/\",\"is_cart\":\"\",\"cart_redirect_after_add\":\"no\"..."
+    },
+    {
+      "variable": "woocommerce_params",
+      "data_preview": "{\"ajax_url\":\"\\/wp-admin\\/admin-ajax.php\",\"wc_ajax_url\":\"\\/?wc-ajax=%%endpoint%%\",\"i18n_password_show\":\"Show password\",\"i18n_password_hide\":\"Hide password\"}"
+    },
+    {
+      "variable": "ht_ctc_chat_var",
+      "data_preview": "{\"number\":\"9779818520587\",\"pre_filled\":\"\",\"dis_m\":\"show\",\"dis_d\":\"show\",\"css\":\"display: none; cursor: pointer; z-index: 99999999;\",\"pos_d\":\"position: fixed; bottom: 15px; right: 15px;\",\"pos_m\":\"positi..."
+    },
+    {
+      "variable": "ht_ctc_variables",
+      "data_preview": "{\"g_an_event_name\":\"click to chat\",\"pixel_event_type\":\"trackCustom\",\"pixel_event_name\":\"Click to Chat by HoliThemes\",\"g_an_params\":[\"g_an_param_1\",\"g_an_param_2\",\"g_an_param_3\"],\"g_an_param_1\":{\"key\":..."
+    },
+    {
+      "variable": "coblocksTinyswiper",
+      "data_preview": "{\"carouselPrevButtonAriaLabel\":\"Previous\",\"carouselNextButtonAriaLabel\":\"Next\",\"sliderImageAriaLabel\":\"Image\"}"
+    },
+    {
+      "variable": "mailoptin_globals",
+      "data_preview": "{\"public_js\":\"https:\\/\\/vyasretreat.com\\/wp-content\\/plugins\\/mailoptin\\/src\\/core\\/src\\/assets\\/js\\/src\",\"public_sound\":\"https:\\/\\/vyasretreat.com\\/wp-content\\/plugins\\/mailoptin\\/src\\/core\\/src\\/ass..."
+    },
+    {
+      "variable": "woonp_vars",
+      "data_preview": "{\"rounding\":\"down\",\"default_value\":\"price\",\"price_decimals\":\"2\"}"
+    },
+    {
+      "variable": "mesmerize_backstretch",
+      "data_preview": "{\"images\":[\"https:\\/\\/vyasretreat.com\\/wp-content\\/uploads\\/2024\\/05\\/cropped-Banner-VR.jpg\",\"https:\\/\\/vyasretreat.com\\/wp-content\\/uploads\\/2024\\/05\\/F51E9B6E-E101-47B9-A8CF-39074C4FB977.jpg\",\"https..."
+    },
+    {
+      "variable": "wc_order_attribution",
+      "data_preview": "{\"params\":{\"lifetime\":1.0000000000000000818030539140313095458623138256371021270751953125e-5,\"session\":30,\"base64\":false,\"ajaxurl\":\"https:\\/\\/vyasretreat.com\\/wp-admin\\/admin-ajax.php\",\"prefix\":\"wc_ord..."
+    },
+    {
+      "variable": "wc_cart_fragments_params",
+      "data_preview": "{\"ajax_url\":\"\\/wp-admin\\/admin-ajax.php\",\"wc_ajax_url\":\"\\/?wc-ajax=%%endpoint%%\",\"cart_hash_key\":\"wc_cart_hash_71bf1e124a7f5c6aa72c3b75a77707dd\",\"fragment_name\":\"wc_fragments_71bf1e124a7f5c6aa72c3b75a..."
+    }
+  ],
+  "forms": [
+    {
+      "action": "https://vyasretreat.com/",
+      "method": "post",
+      "inputs": [
+        "EMAIL",
+        "",
+        "_mc4wp_honeypot",
+        "_mc4wp_timestamp",
+        "_mc4wp_form_id",
+        "_mc4wp_form_element_id"
+      ]
+    }
+  ],
+  "ajax_indicators": [
+    "ajax",
+    "fetch"
+  ],
+  "structured_data": []
+}

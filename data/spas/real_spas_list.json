@@ -1,0 +1,66 @@
+[
+  {
+    "name": "The Spa at Dwarika's",
+    "url": "https://dwarikas.com/spa/",
+    "category": "hotel_spa",
+    "location": "Kathmandu",
+    "description": "Luxury spa at Dwarika's Hotel",
+    "discovered_at": "2025-07-12T00:30:15.014294"
+  },
+  {
+    "name": "The Spa at Gokarna Forest Resort",
+    "url": "https://www.gokarnaforestresort.com/spa/",
+    "category": "resort_spa",
+    "location": "Kathmandu",
+    "description": "Forest resort spa",
+    "discovered_at": "2025-07-12T00:30:15.014303"
+  },
+  {
+    "name": "The Spa at Himalayan Front Hotel",
+    "url": "https://www.himalayanfront.com/spa/",
+    "category": "hotel_spa",
+    "location": "Pokhara",
+    "description": "Hotel spa with mountain views",
+    "discovered_at": "2025-07-12T00:30:15.014305"
+  },
+  {
+    "name": "Nepal Ayurveda Home Spa",
+    "url": "https://ayurveda.com.np/spa-services/",
+    "category": "ayurvedic_spa",
+    "location": "Kathmandu",
+    "description": "Ayurvedic spa treatments",
+    "discovered_at": "2025-07-12T00:30:15.014306"
+  },
+  {
+    "name": "Summit Wellness Spa",
+    "url": "https://summitwellness.com.np/spa-services/",
+    "category": "wellness_spa",
+    "location": "Kathmandu",
+    "description": "Wellness and massage services",
+    "discovered_at": "2025-07-12T00:30:15.014308"
+  },
+  {
+    "name": "The Terraces Resort & Spa",
+    "url": "https://www.terracesresort.com/wellness/spa/",
+    "category": "resort_spa",
+    "location": "Kathmandu",
+    "description": "Resort spa services",
+    "discovered_at": "2025-07-12T00:30:15.014309"
+  },
+  {
+    "name": "Dwarika's Resort Spa",
+    "url": "https://dwarikas-dhulikhel.com/spa/",
+    "category": "resort_spa",
+    "location": "Dhulikhel",
+    "description": "Mountain resort spa",
+    "discovered_at": "2025-07-12T00:30:15.014310"
+  },
+  {
+    "name": "The Senses Spa",
+    "url": "https://www.thesensesspa.com/services/",
+    "category": "day_spa",
+    "location": "Multiple",
+    "description": "Day spa services",
+    "discovered_at": "2025-07-12T00:30:15.014312"
+  }
+]

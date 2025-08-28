@@ -1,0 +1,36 @@
+{
+  "name": "The Terraces Resort & Spa",
+  "url": "https://www.terracesresort.com/wellness",
+  "title": "Wellness Retreat and Spa Nepal | The Terraces Kathmandu",
+  "description": "Discover the ultimate wellness retreat at The Terrace. Pamper in rejuvenating treatments, yoga classes, and meditation sessions in a serene atmosphere.",
+  "contact_info": {
+    "phone": [
+      "+977 9802322755"
+    ],
+    "email": [
+      "info@terracesresort.com"
+    ],
+    "address": [
+      "var validationMessages = { required: \"This field is required.\", email: \"Please enter a valid e-mail address.\", url: \"Please enter a valid URL.\", date: \"Please enter a valid date.\", }"
+    ]
+  },
+  "services": [
+    "Wellness Retreat at Kathmandu",
+    "Embark on a journey of deep inner rejuvenation",
+    "Yoga & Healing Sessions",
+    "Pool & Gym",
+    "With countless places to rejuvenate and relax against a breathtaking natural panorama of soul-soothing views, we make it very easy to appreciate the healing power of nature with an abundance of fresh mountain air.",
+    "FOR RESERVATIONS",
+    "CONTACT US",
+    "FOR RESERVATIONS"
+  ],
+  "pricing": [],
+  "pricing_details": [],
+  "images": [
+    "https://www.terracesresort.com/wellness/integration/tc-theme/public/svg/svg-icons.svg",
+    "https://image-tc.galaxy.tf/wijpeg-5k5p8mxzobxwahg6vfep6pj9p/016.jpg?rotate=0&crop=0%2C460%2C1428%2C1540&width=960",
+    "https://image-tc.galaxy.tf/wijpeg-adff3pv9r4qs6angzf72gqn4l/yoga-healing-sessions.jpg?width=960",
+    "https://image-tc.galaxy.tf/wijpeg-7rnlc1m55xe9g5npx78fp8w48/infinity-pool-gym.jpg?width=960"
+  ],
+  "scraped_at": "2025-07-12T00:10:08.604192"
+}

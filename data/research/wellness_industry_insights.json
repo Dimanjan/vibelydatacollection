@@ -1,0 +1,28 @@
+{
+  "analysis_date": "2025-07-12T00:23:31.428786",
+  "total_resorts": 7,
+  "total_services": 156,
+  "total_packages": 63,
+  "total_treatments": 80,
+  "total_testimonials": 62,
+  "data_completeness": 57.14285714285714,
+  "most_comprehensive_resort": "Ayurveda Health Home",
+  "service_categories": {
+    "massage": 11,
+    "spa": 7,
+    "yoga": 7,
+    "ayurvedic": 16,
+    "therapy": 6,
+    "beauty": 3,
+    "wellness": 21,
+    "retreat": 7,
+    "package": 16,
+    "treatment": 11
+  },
+  "locations": {
+    "Kathmandu": 3,
+    "Pokhara": 1,
+    "Dhulikhel": 1,
+    "Multiple": 1
+  }
+}

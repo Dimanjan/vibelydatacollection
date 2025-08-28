@@ -1,0 +1,55 @@
+{
+  "name": "Tushita Yoga Retreats",
+  "consolidated_at": "2025-07-12T00:22:02.445278",
+  "basic_info": {
+    "title": "Tushita Yoga Retreats, spiritual awakening, self realization, Pokhara, Nepal",
+    "url": "https://www.tushitanepal.com/",
+    "description": "Tushita Nepal is an ideal yoga retreat resort in Pokhara Valley for self realization / spiritual awakening- in the bosom of mighty Himalayas."
+  },
+  "services": [
+    "Unique Features",
+    "Useful Links",
+    "Tushita Nepal Yoga Retreats",
+    "FIND US ON",
+    "Cordial Greetings!",
+    "Downloads",
+    "An Ideal Yoga Retreat Resort in the Himalaya of Nepal",
+    "NOBLE KNOWLEDGE",
+    "TUSHITA - NEPAL",
+    "Contact"
+  ],
+  "pricing": [],
+  "packages": [],
+  "treatments": [],
+  "testimonials": [],
+  "contact_info": {
+    "phone": [
+      "+977 061 621222",
+      "9856025232"
+    ],
+    "email": [
+      "tushitanepal@gmail.com",
+      "panchavedi@yahoo.com"
+    ],
+    "address": [
+      "Address:"
+    ]
+  },
+  "images": [
+    "https://www.tushitanepal.com/images/logo2.jpg",
+    "https://www.tushitanepal.com/images/japanese.png",
+    "https://www.tushitanepal.com/images/nepali.png",
+    "https://www.tushitanepal.com/images/gallery.png",
+    "https://www.tushitanepal.com/images/reviews.png"
+  ],
+  "api_data": {},
+  "network_analysis": {
+    "potential_apis": [],
+    "ajax_endpoints": []
+  },
+  "data_sources": [
+    "detailed_tushita_yoga_retreats.json",
+    "network_analysis_tushita_yoga_retreats.json",
+    "analysis_tushita_yoga_retreats.json"
+  ]
+}

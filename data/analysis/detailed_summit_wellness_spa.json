@@ -1,0 +1,58 @@
+{
+  "name": "Summit Wellness Spa",
+  "url": "https://summitwellness.com.np/",
+  "title": "Summit Wellness - Best Spa and Massage Service in Kathmandu",
+  "description": "We Summit Wellness located at Kathmandu provide you the best spa and massage services. Experience serene, tranquil and harmonious atmosphere in summit wellness",
+  "contact_info": {
+    "phone": [
+      "9863339266",
+      "9801303529",
+      "9851147867"
+    ],
+    "email": [
+      "info@summitwellness.com.np"
+    ],
+    "address": [
+      "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Place\",\"@id\":\"https://summitwellness.com.np/#place\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"Paknajol-16\",\"addressLocality\":\"Kathmandu\",\"addressRegion\":\"Bagmati\",\"postalCode\":\"44600\",\"addressCountry\":\"Nepal\"}},{\"@type\":\"Organization\",\"@id\":\"https://summitwellness.com.np/#organization\",\"name\":\"Summit Wellness\",\"url\":\"https://summitwellness.com.np\",\"sameAs\":[\"https://www.facebook.com/Summiwellness\"],\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"Paknajol-16\",\"addressLocality\":\"Kathmandu\",\"addressRegion\":\"Bagmati\",\"postalCode\":\"44600\",\"addressCountry\":\"Nepal\"},\"logo\":{\"@type\":\"ImageObject\",\"@id\":\"https://summitwellness.com.np/#logo\",\"url\":\"https://summitwellness.com.np/wp-content/uploads/2023/06/summitwelness-logo.png\",\"contentUrl\":\"https://summitwellness.com.np/wp-content/uploads/2023/06/summitwelness-logo.png\",\"caption\":\"Summit Wellness\",\"inLanguage\":\"en-US\",\"width\":\"300\",\"height\":\"251\"},\"contactPoint\":[{\"@type\":\"ContactPoint\",\"telephone\":\"+977-9851147867\",\"contactType\":\"customer support\"},{\"@type\":\"ContactPoint\",\"telephone\":\"+977-014255099\",\"contactType\":\"customer support\"}],\"location\":{\"@id\":\"https://summitwellness.com.np/#place\"}},{\"@type\":\"WebSite\",\"@id\":\"https://summitwellness.com.np/#website\",\"url\":\"https://summitwellness.com.np\",\"name\":\"Summit Wellness\",\"publisher\":{\"@id\":\"https://summitwellness.com.np/#organization\"},\"inLanguage\":\"en-US\",\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":\"https://summitwellness.com.np/?s={search_term_string}\",\"query-input\":\"required name=search_term_string\"}},{\"@type\":\"ImageObject\",\"@id\":\"https://summitwellness.com.np/wp-content/uploads/2020/09/Relaxed-1.svg\",\"url\":\"https://summitwellness.com.np/wp-content/uploads/2020/09/Relaxed-1.svg\",\"width\":\"200\",\"height\":\"200\",\"inLanguage\":\"en-US\"},{\"@type\":\"WebPage\",\"@id\":\"https://summitwellness.com.np/#webpage\",\"url\":\"https://summitwellness.com.np/\",\"name\":\"Summit Wellness - Best Spa and Massage Service in Kathmandu\",\"datePublished\":\"2020-09-14T12:28:04+05:45\",\"dateModified\":\"2025-07-02T14:38:36+05:45\",\"about\":{\"@id\":\"https://summitwellness.com.np/#organization\"},\"isPartOf\":{\"@id\":\"https://summitwellness.com.np/#website\"},\"primaryImageOfPage\":{\"@id\":\"https://summitwellness.com.np/wp-content/uploads/2020/09/Relaxed-1.svg\"},\"inLanguage\":\"en-US\"},{\"@type\":\"Person\",\"@id\":\"https://summitwellness.com.np/#author\",\"name\":\"Admin\",\"image\":{\"@type\":\"ImageObject\",\"@id\":\"https://secure.gravatar.com/avatar/7ecc32c9a153c81c6df8f9e92354bd78?s=96&amp;d=mm&amp;r=g\",\"url\":\"https://secure.gravatar.com/avatar/7ecc32c9a153c81c6df8f9e92354bd78?s=96&amp;d=mm&amp;r=g\",\"caption\":\"Admin\",\"inLanguage\":\"en-US\"},\"sameAs\":[\"https://summitwellness.com.np/\"],\"worksFor\":{\"@id\":\"https://summitwellness.com.np/#organization\"}},{\"@type\":\"Article\",\"headline\":\"Summit Wellness - Best Spa and Massage Service in Kathmandu\",\"keywords\":\"summit wellness,summit wellness spa in kathmandu,best spa and massage center,spa and massage in kathmandu\",\"datePublished\":\"2020-09-14T12:28:04+05:45\",\"dateModified\":\"2025-07-02T14:38:36+05:45\",\"author\":{\"@id\":\"https://summitwellness.com.np/#author\",\"name\":\"Admin\"},\"publisher\":{\"@id\":\"https://summitwellness.com.np/#organization\"},\"description\":\"We Summit Wellness located at Kathmandu provide you the best spa and massage services. Experience serene, tranquil and harmonious atmosphere in summit wellness\",\"name\":\"Summit Wellness - Best Spa and Massage Service in Kathmandu\",\"@id\":\"https://summitwellness.com.np/#richSnippet\",\"isPartOf\":{\"@id\":\"https://summitwellness.com.np/#webpage\"},\"image\":{\"@id\":\"https://summitwellness.com.np/wp-content/uploads/2020/09/Relaxed-1.svg\"},\"inLanguage\":\"en-US\",\"mainEntityOfPage\":{\"@id\":\"https://summitwellness.com.np/#webpage\"}}]}",
+      "Address"
+    ]
+  },
+  "services": [
+    "Home",
+    "SUMMIT WELLNESS Spa and Massage Center",
+    "Welcome to Summit Wellness Center & Spa.",
+    "About Us",
+    "The ultimate destination for experiencing a serene, tranquil, and harmonious atmosphere.",
+    "Massage",
+    "Body Care And Beauty",
+    "Welcome to Summit Wellness Center & Spa.",
+    "Natural Relaxation",
+    "COMBO PACK",
+    "Happy Hour Cheap Massage 9 am to 1 PM.",
+    "Special package",
+    "Opening hours",
+    "Book your time and date by sending us message on WhatsApp or fill your details",
+    "Get discounts! Join today."
+  ],
+  "pricing": [],
+  "pricing_details": [
+    "Rs. 100",
+    "Rs.300",
+    "Rs. 450",
+    "Rs. 250",
+    "Rs.350",
+    "Rs.500",
+    "Rs. 200",
+    "Rs. 150",
+    "Rs.120",
+    "Rs. 500"
+  ],
+  "images": [
+    "https://summitwellness.com.np/wp-content/uploads/2023/06/summitwelness-logo.png",
+    "https://summitwellness.com.np/wp-content/uploads/2020/09/Relaxed-1.svg",
+    "https://summitwellness.com.np/wp-content/uploads/2020/09/Relaxed-1.svg",
+    "https://summitwellness.com.np/wp-content/uploads/2023/06/summitwelness-logo.png",
+    "https://summitwellness.com.np/wp-content/uploads/2023/06/Massage-1-1024x683.jpg"
+  ],
+  "scraped_at": "2025-07-12T00:10:06.429650"
+}

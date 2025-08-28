@@ -1,0 +1,104 @@
+{
+  "name": "The Senses Spa",
+  "url": "https://www.thesensesspa.com/",
+  "page_title": "Welcome To The Senses Spa",
+  "meta_description": "Welcome To The Senses Spa",
+  "scripts": [
+    "https://www.googletagmanager.com/gtag/js?id=G-K6KDSKTKPM",
+    "https://www.thesensesspa.com/template/web/js/plugins.js",
+    "https://www.thesensesspa.com/template/web/js/jquery.validate.min.js",
+    "https://www.thesensesspa.com/template/web/js/main.js",
+    "https://www.thesensesspa.com/template/web/js/custom.js"
+  ],
+  "api_endpoints": [],
+  "data_sources": [],
+  "forms": [
+    {
+      "action": "https://www.thesensesspa.com/",
+      "method": "GET",
+      "inputs": [
+        "email"
+      ]
+    },
+    {
+      "action": "https://www.thesensesspa.com/",
+      "method": "GET",
+      "inputs": [
+        "product_check[]",
+        "product_qnt_1",
+        "product_net_qnt_1",
+        "product_price_1",
+        "product_qty_1",
+        "product_total_1"
+      ]
+    },
+    {
+      "action": "https://www.thesensesspa.com/",
+      "method": "GET",
+      "inputs": [
+        "product_check[]",
+        "product_qnt_1",
+        "product_net_qnt_1",
+        "product_price_1",
+        "product_qty_1",
+        "product_total_1"
+      ]
+    },
+    {
+      "action": "https://www.thesensesspa.com/",
+      "method": "GET",
+      "inputs": [
+        "product_check[]",
+        "product_qnt_1",
+        "product_net_qnt_1",
+        "product_price_1",
+        "product_qty_1",
+        "product_total_1"
+      ]
+    },
+    {
+      "action": "https://www.thesensesspa.com/",
+      "method": "GET",
+      "inputs": [
+        "product_check[]",
+        "product_qnt_1",
+        "product_net_qnt_1",
+        "product_price_1",
+        "product_qty_1",
+        "product_total_1"
+      ]
+    }
+  ],
+  "ajax_indicators": [],
+  "structured_data": [
+    {
+      "@context": "http://schema.org/",
+      "@type": "Organization",
+      "headline": "Welcome To The Senses Spa and Wellness | For Body, Mind and Soul|Senses Spa and Wellness",
+      "keywords": "Welcome To The Senses Spa",
+      "description": "Welcome To The Senses Spa",
+      "url": "https://www.thesensesspa.com/",
+      "sameAs": [
+        "https://www.facebook.com/SensesSpaNepal",
+        "https://www.instagram.com/senses.spa.and.wellness/",
+        "https://www.linkedin.com/company/90649229/",
+        "https://www.tiktok.com/@sensesspa123"
+      ],
+      "image": {
+        "@type": "ImageObject",
+        "height": "",
+        "width": "",
+        "url": "https://www.thesensesspa.com/images/preference/joSnM-logo.png"
+      },
+      "author": "Welcome To The Senses Spa and Wellness | For Body, Mind and Soul",
+      "publisher": {
+        "@type": "Organization",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.thesensesspa.com/images/preference/joSnM-logo.png"
+        },
+        "name": "Welcome To The Senses Spa and Wellness | For Body, Mind and Soul|Senses Spa and Wellness"
+      }
+    }
+  ]
+}

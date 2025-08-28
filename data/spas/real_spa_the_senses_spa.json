@@ -1,0 +1,36 @@
+{
+  "name": "The Senses Spa",
+  "url": "https://www.thesensesspa.com/services/",
+  "category": "day_spa",
+  "location": "Multiple",
+  "title": "Welcome To The Senses Spa and Wellness | For Body, Mind and Soul - Service-list",
+  "contact_info": {
+    "phone": [
+      "+977 9801467036",
+      "+977 9801492524"
+    ],
+    "email": [
+      "info@thesensesspa.com"
+    ]
+  },
+  "services": [
+    "Services"
+  ],
+  "packages": [],
+  "pricing_data": [],
+  "operating_hours": [
+    "Instagram",
+    "{\n\t\t\"@context\": \"http://schema.org/\",\n\t\t\"@type\": \"Organization\",\n\t\t\"headline\": \"Welcome To The Senses Spa and Wellness | For Body, Mind and Soul|Senses Spa and Wellness\",\n\t\t\"keywords\": \"Welcome To The Senses Spa\",\n\t\t\"description\": \"Welcome To The Senses Spa\",\n\t\t\"url\": \"https://www.thesensesspa.com/\",\n\t\t\"sameAs\": [\n\t\t\t\t\t\"https://www.facebook.com/SensesSpaNepal\",\"https://www.instagram.com/senses.spa.and.wellness/\",\"https://www.linkedin.com/company/90649229/\",\"https://www.tiktok.com/@sensesspa123\"\n\t\t\t\t\t],\n\t\t\"image\": {\n\t\t  \"@type\": \"ImageObject\",\n\t\t  \"height\": \"\",\n\t\t  \"width\": \"\",\n\t\t  \"url\": \"https://www.thesensesspa.com/images/preference/joSnM-logo.png\"\n\t\t},\n\t\t\"author\": \"Welcome To The Senses Spa and Wellness | For Body, Mind and Soul\",\n\t\t\"publisher\": {\n\t\t  \"@type\": \"Organization\",\n\t\t  \"logo\": {\n\t\t\t\"@type\": \"ImageObject\",\n\t\t\t\"url\": \"https://www.thesensesspa.com/images/preference/joSnM-logo.png\"\n\t\t  },\n\t\t  \"name\": \"Welcome To The Senses Spa and Wellness | For Body, Mind and Soul|Senses Spa and Wellness\"\n\t  }}",
+    "window.dataLayer = window.dataLayer || [];\r\n  function gtag(){dataLayer.push(arguments);}\r\n  gtag('js', new Date());\r\n\r\n  gtag('config', 'G-K6KDSKTKPM');",
+    "window.fbAsyncInit = function() {\r\n        FB.init({\r\n          xfbml            : true,\r\n          version          : 'v19.0'\r\n        });\r\n      };\r\n\r\n      (function(d, s, id) {\r\n        var js, fjs = d.getElementsByTagName(s)[0];\r\n        if (d.getElementById(id)) return;\r\n        js = d.createElement(s); js.id = id;\r\n        js.src = 'https://connect.facebook.net/en_US/sdk/xfbml.customerchat.js';\r\n        fjs.parentNode.insertBefore(js, fjs);\r\n      }(document, 'script', 'facebook-jssdk'));"
+  ],
+  "images": [
+    "https://www.thesensesspa.com/images/preference/joSnM-logo.png",
+    "https://www.thesensesspa.com/images/preference/joSnM-logo.png",
+    "https://www.thesensesspa.com/images/service/listimage/UCz5A-body.jpg",
+    "https://www.thesensesspa.com/images/service/listimage/HMs6y-beauty.jpg",
+    "https://www.thesensesspa.com/images/service/listimage/76w0W-yoga.jpg",
+    "https://www.thesensesspa.com/template/web/img/icons/payment-5.jpg"
+  ],
+  "scraped_at": "2025-07-12T00:30:37.970862"
+}

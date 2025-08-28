@@ -1,0 +1,18 @@
+{
+  "name": "The Senses Spa",
+  "url": "https://www.thesensesspa.com/",
+  "potential_apis": [],
+  "ajax_endpoints": [],
+  "data_urls": [],
+  "script_sources": [
+    "https://www.googletagmanager.com/gtag/js?id=G-K6KDSKTKPM",
+    "https://www.thesensesspa.com/template/web/js/plugins.js",
+    "https://www.thesensesspa.com/template/web/js/jquery.validate.min.js",
+    "https://www.thesensesspa.com/template/web/js/main.js",
+    "https://www.thesensesspa.com/template/web/js/custom.js"
+  ],
+  "form_actions": [],
+  "network_patterns": [
+    "api"
+  ]
+}

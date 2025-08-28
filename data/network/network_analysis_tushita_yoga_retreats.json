@@ -1,0 +1,33 @@
+{
+  "name": "Tushita Yoga Retreats",
+  "url": "https://www.tushitanepal.com/",
+  "potential_apis": [],
+  "ajax_endpoints": [],
+  "data_urls": [],
+  "script_sources": [
+    "https://www.tushitanepal.com/translate.google.com/translate_a/elementa0d8.html?cb=googleTranslateElementInit",
+    "https://www.tushitanepal.com/javascripts/foundation.min.js",
+    "https://www.tushitanepal.com/javascripts/jquery.easing.1.3.js",
+    "https://www.tushitanepal.com/javascripts/elasticslideshow.js",
+    "https://www.tushitanepal.com/javascripts/jquery.carouFredSel-6.0.5-packed.js",
+    "https://www.tushitanepal.com/javascripts/jquery.cycle.js",
+    "https://www.tushitanepal.com/javascripts/app.js",
+    "https://www.tushitanepal.com/javascripts/modernizr.foundation.js",
+    "https://www.tushitanepal.com/javascripts/slidepanel.js",
+    "https://www.tushitanepal.com/javascripts/scrolltotop.js",
+    "https://www.tushitanepal.com/javascripts/hoverIntent.js",
+    "https://www.tushitanepal.com/javascripts/superfish.js",
+    "https://www.tushitanepal.com/javascripts/responsivemenu.js",
+    "https://www.tushitanepal.com/javascripts/custom.js",
+    "https://www.tushitanepal.com/ajax.googleapis.com/ajax/libs/jquery/3.1.1/jquery.min.js",
+    "https://www.tushitanepal.com/maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js",
+    "https://www.tushitanepal.com/ajax.googleapis.com/ajax/libs/jquery/1.9.1/jquery.min.js",
+    "https://www.tushitanepal.com/gal/js/vendor/bootstrap.min.js",
+    "https://www.tushitanepal.com/gal/js/plugins.js",
+    "https://www.tushitanepal.com/gal/js/jquery.prettyPhoto.js",
+    "https://www.tushitanepal.com/gal/js/main.js",
+    "https://www.tushitanepal.com/s7.addthis.com/js/300/addthis_widget.js#pubid=ra-58564eb00721b0c5"
+  ],
+  "form_actions": [],
+  "network_patterns": []
+}

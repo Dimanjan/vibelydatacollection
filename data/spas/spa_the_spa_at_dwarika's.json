@@ -1,0 +1,28 @@
+{
+  "name": "The Spa at Dwarika's",
+  "url": "https://dwarikas.com/spa/",
+  "category": "hotel_spa",
+  "location": "Kathmandu",
+  "title": "Spa Deals | Dwarika's Kathmandu Hotel",
+  "contact_info": {
+    "email": [
+      "info@dwarikas.com",
+      "sales@dwarikas.com"
+    ]
+  },
+  "services": [
+    "Pancha Kosha Himalayan Spa"
+  ],
+  "pricing_data": [],
+  "images": [
+    "https://dwarikas.com/spa/integration/tc-theme/public/svg/svg-icons.svg",
+    "https://image-tc.galaxy.tf/wijpeg-60odz2jcx2fvfhmt0ak9p12co/dsc05116_standard.jpg?crop=112%2C0%2C1777%2C1333",
+    "https://image-tc.galaxy.tf/wijpeg-3z2wd1yr7pfm8shgn66d5qvt7/4y4a2012-copy_standard.jpg?crop=0%2C50%2C2000%2C1500",
+    "https://image-tc.galaxy.tf/wijpeg-cx4qjp2naqksi3rc3zfesp56m/img-9454_standard.jpg?crop=112%2C0%2C1777%2C1333",
+    "https://image-tc.galaxy.tf/wijpeg-o4g5ei1ltc0g4sy3wko1anp7/spa_standard.jpg?crop=0%2C434%2C1510%2C1133",
+    "https://image-tc.galaxy.tf/wijpeg-5bxarktlrvebf8vkwn8jg8220/spa-6-copy_standard.jpg?crop=327%2C0%2C1347%2C1010",
+    "https://image-tc.galaxy.tf/wijpeg-baohvqplvu8g61ajca690xcao/jso-6491_standard.jpg?crop=112%2C0%2C1777%2C1333",
+    "https://image-tc.galaxy.tf/wipng-5hsnb2l98vd6getaekl314kts/file.png"
+  ],
+  "scraped_at": "2025-07-12T00:28:24.909388"
+}

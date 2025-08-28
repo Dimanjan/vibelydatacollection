@@ -1,0 +1,33 @@
+{
+  "name": "Ayurveda Health Home",
+  "url": "https://ayurveda.com.np/",
+  "title": "Ayurveda Health Home - #1 Best Ayurveda & Panchakarma Center",
+  "description": "Experience the benefits of Ayurvedic treatments, therapies, & Panchakarma retreats for wellness, detox, spa, massage, & healing rituals at our center.",
+  "contact_info": {
+    "phone": [
+      "9802304442",
+      "9802304441",
+      "+977 9802304447"
+    ],
+    "email": [
+      "info@ayurveda.com.np",
+      "sattva@ayurveda.com.np"
+    ],
+    "address": [
+      "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Place\",\"@id\":\"https://ayurveda.com.np/#place\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"Tarakeshwor-3, Dadagaun Tokha \\u2013 07, Dhapasi Tilingatar\",\"addressLocality\":\"Kathmandu\",\"addressRegion\":\"Bagmati\",\"postalCode\":\"44600\",\"addressCountry\":\"NP\"}},{\"@type\":\"Organization\",\"@id\":\"https://ayurveda.com.np/#organization\",\"name\":\"Ayurveda Health Home\",\"url\":\"https://ayurveda.com.np\",\"sameAs\":[\"https://www.facebook.com/AyurvedaHealthHome.Nepal\",\"https://twitter.com/ayurveda_hh\",\"https://www.tiktok.com/@ayurveda_health_home\",\"https://www.youtube.com/channel/UC7sY28Fv1xbt5wirY-7_kPg\",\"https://www.instagram.com/ayurvedahealthhome_2001/\"],\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"Tarakeshwor-3, Dadagaun Tokha \\u2013 07, Dhapasi Tilingatar\",\"addressLocality\":\"Kathmandu\",\"addressRegion\":\"Bagmati\",\"postalCode\":\"44600\",\"addressCountry\":\"NP\"},\"logo\":{\"@type\":\"ImageObject\",\"@id\":\"https://ayurveda.com.np/#logo\",\"url\":\"https://ayurveda.com.np/wp-content/uploads/2022/05/logo-ayurveda-e1654001350875.png\",\"contentUrl\":\"https://ayurveda.com.np/wp-content/uploads/2022/05/logo-ayurveda-e1654001350875.png\",\"caption\":\"Ayurveda Health Home\",\"inLanguage\":\"en-US\",\"width\":\"1460\",\"height\":\"620\"},\"contactPoint\":[{\"@type\":\"ContactPoint\",\"telephone\":\"9802304441\",\"contactType\":\"customer support\"},{\"@type\":\"ContactPoint\",\"telephone\":\"9802304442\",\"contactType\":\"customer support\"}],\"location\":{\"@id\":\"https://ayurveda.com.np/#place\"}},{\"@type\":\"WebSite\",\"@id\":\"https://ayurveda.com.np/#website\",\"url\":\"https://ayurveda.com.np\",\"name\":\"Ayurveda Health Home\",\"alternateName\":\"Ayurveda &amp; Panchakarma centre in Nepal.\",\"publisher\":{\"@id\":\"https://ayurveda.com.np/#organization\"},\"inLanguage\":\"en-US\",\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":\"https://ayurveda.com.np/?s={search_term_string}\",\"query-input\":\"required name=search_term_string\"}},{\"@type\":\"ImageObject\",\"@id\":\"https://ayurveda.com.np/wp-content/uploads/2022/10/SZ.jpg\",\"url\":\"https://ayurveda.com.np/wp-content/uploads/2022/10/SZ.jpg\",\"width\":\"1920\",\"height\":\"1280\",\"caption\":\"Panchakarma\",\"inLanguage\":\"en-US\"},{\"@type\":\"WebPage\",\"@id\":\"https://ayurveda.com.np/#webpage\",\"url\":\"https://ayurveda.com.np/\",\"name\":\"Ayurveda Health Home - #1 Best Ayurveda &amp; Panchakarma Center\",\"datePublished\":\"2020-12-09T09:54:48+05:45\",\"dateModified\":\"2025-04-29T19:07:10+05:45\",\"about\":{\"@id\":\"https://ayurveda.com.np/#organization\"},\"isPartOf\":{\"@id\":\"https://ayurveda.com.np/#website\"},\"primaryImageOfPage\":{\"@id\":\"https://ayurveda.com.np/wp-content/uploads/2022/10/SZ.jpg\"},\"inLanguage\":\"en-US\"},{\"@type\":\"Person\",\"@id\":\"https://ayurveda.com.np/author/aah/\",\"name\":\"Ayurveda Health Home\",\"url\":\"https://ayurveda.com.np/author/aah/\",\"image\":{\"@type\":\"ImageObject\",\"@id\":\"https://ayurveda.com.np/wp-content/litespeed/avatar/e6800e7b63803b2192d49d96622d0684.jpg?ver=1752013534\",\"url\":\"https://ayurveda.com.np/wp-content/litespeed/avatar/e6800e7b63803b2192d49d96622d0684.jpg?ver=1752013534\",\"caption\":\"Ayurveda Health Home\",\"inLanguage\":\"en-US\"},\"sameAs\":[\"https://ayurveda.webserving.biz\"],\"worksFor\":{\"@id\":\"https://ayurveda.com.np/#organization\"}},{\"@type\":\"Article\",\"headline\":\"Ayurveda Health Home - #1 Best Ayurveda &amp; Panchakarma Center\",\"keywords\":\"Ayurveda Health Home, Ayurvedic therapies, Panchakarma therapy, Panchakarma retreat, Ayurvedic wellness\",\"datePublished\":\"2020-12-09T09:54:48+05:45\",\"dateModified\":\"2025-04-29T19:07:10+05:45\",\"author\":{\"@id\":\"https://ayurveda.com.np/author/aah/\",\"name\":\"Ayurveda Health Home\"},\"publisher\":{\"@id\":\"https://ayurveda.com.np/#organization\"},\"description\":\"Experience the benefits of Ayurvedic treatments, therapies, &amp; Panchakarma retreats for wellness, detox, spa, massage, &amp; healing rituals at our center.\",\"name\":\"Ayurveda Health Home - #1 Best Ayurveda &amp; Panchakarma Center\",\"@id\":\"https://ayurveda.com.np/#richSnippet\",\"isPartOf\":{\"@id\":\"https://ayurveda.com.np/#webpage\"},\"image\":{\"@id\":\"https://ayurveda.com.np/wp-content/uploads/2022/10/SZ.jpg\"},\"inLanguage\":\"en-US\",\"mainEntityOfPage\":{\"@id\":\"https://ayurveda.com.np/#webpage\"}}]}",
+      "Discover our specially designed packages to address your unique health needs at Ayurveda Health Home. Our packages include Anti-Aging, Weight Management, Stress Management, Immuno Boosting, Detox, Chakra Regulation, Post-Covid Care & many more..."
+    ]
+  },
+  "services": [
+    "PACKAGES We Provide",
+    "WELLNESS PACKAGES",
+    "OTHER PACKAGE"
+  ],
+  "pricing": [],
+  "pricing_details": [],
+  "images": [
+    "https://ayurveda.com.np/wp-content/uploads/2022/05/logo-ayurveda-e1654001350875.png",
+    "https://ayurveda.com.np/wp-content/uploads/2022/05/logo-ayurveda-e1654001350875.png"
+  ],
+  "scraped_at": "2025-07-12T00:10:16.417428"
+}

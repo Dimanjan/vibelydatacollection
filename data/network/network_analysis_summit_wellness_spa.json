@@ -1,0 +1,23 @@
+{
+  "name": "Summit Wellness Spa",
+  "url": "https://summitwellness.com.np/",
+  "potential_apis": [
+    {
+      "url": "https://summitwellness.com.np/wp-json/wp/v2/posts",
+      "status": 200,
+      "content_type": "application/json; charset=UTF-8",
+      "content_preview": "ds\u0010����\u0003�\u00198��:���M����{�\u0012I=�\u001e+7\u001e�빋\u001d�g��\u000f�\\-�I�\u0005�\u00194(�I���W�fvCg���l�\r\u0012�\u001d\u0017�5�D\u001b�sM����\u0000 \u0011\u0018\"\u0000�1$�\u0000�\u0014����\u0003�\u0001R-��H�w\n�:��Q\u001c�1V��ƹx��m֚p��\u0006�G�\u0003i��4�>�;�ɳ�l�y����\u0015 $H�\u001d�36_�n\u0003�W��C��.��I�\u0004�\u0010�گ\"[�wO�\nb\u001bХi\n�g..."
+    },
+    {
+      "url": "https://summitwellness.com.np/wp-json/wp/v2/pages",
+      "status": 200,
+      "content_type": "application/json; charset=UTF-8",
+      "content_preview": "\u0004r\u001dF\"�I���U\u0019�f�\u0000�#u�ϟ\u0015\u0018�\u001bb\u001d���������):[��+X\u0000�wd�&i�ݹ�6\u0013��D�\u0003\u0002�\"\"\u0010`\u0001Вⱟ���V�Ҭ�C��LH��g�\u001f�D��!u\u0012m��.���\u0001�Ed���\"|�b\u001c\u0007�!�����R4H�n\n\u00112x�/��C\u0005%����@0 �\u001d� (�~���J��V��&��gư U���\u0004��g\u0002��9�x\u0000 Z�7ȟ�\u000f��\t4�^�f\u001d�..."
+    }
+  ],
+  "ajax_endpoints": [],
+  "data_urls": [],
+  "script_sources": [],
+  "form_actions": [],
+  "network_patterns": []
+}

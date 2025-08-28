@@ -1,0 +1,157 @@
+{
+  "name": "Dwarika's Resort",
+  "url": "https://dwarikas-dhulikhel.com/",
+  "page_title": "Dwarika’s Resort Dhulikel | Resort Hotel in Dhulikhel Nepal",
+  "meta_description": "Discover serenity inspired by the stunning beauty of the Himalayas at the Dwarika Resort Dhulikel Kathmandu. Time to book an unforgettable stay.  ",
+  "scripts": [
+    "https://app.secureprivacy.ai/script/65d490fbec0fdfbd81245aa9.js",
+    "https://dwarikas-dhulikhel.com/integration-tools/rate-components/public/rates-proxy.js?v1.3.0",
+    "https://dwarikas-dhulikhel.com/frontend/galaxy-helpers/public/galaxy-helpers.js?v=l-20a8cc96-c263-4467-bdc0-cc8c51cda921",
+    "https://dwarikas-dhulikhel.com/integration/tc-theme/public/js/bundle.js?v4602244e3c06e3970d3f01590437f01d",
+    "https://dwarikas-dhulikhel.com/integration/tc-ext-currency-switcher/public/js/bundle-ext-currency-switcher.js?v4602244e3c06e3970d3f01590437f01d",
+    "https://cdn.galaxy.tf/asset-galaxy/js/gms-latest.min.js?v4602244e3c06e3970d3f01590437f01d",
+    "https://dwarikas-dhulikhel.com/integration/tc-ext-guest-portal/public/compiled/js/main.bundle.js?v4602244e3c06e3970d3f01590437f01d"
+  ],
+  "api_endpoints": [],
+  "data_sources": [
+    {
+      "variable": "galaxyInfo",
+      "data_preview": "{\n\t\twebsite_id: 11145,\n\t    tvs: 0,\n\t    cms_id: 368981,\n\t    iso: \"en_US\",\n\t    local: \"en\",\n\t    traduction_id: 1,\n\t    env: \"prod\",\n\t    domain_unique_id: \"fd42489baa5cdaa24c236480276037d1\",\n\t    p..."
+    },
+    {
+      "variable": "ts_analytics",
+      "data_preview": "{\"booking_engine_hotel_id\":\"110471\",\"hotel_bid\":610389,\"master_brand_bid\":531081,\"brand_bid\":\"\",\"master_brand_chain_id\":\"\"}"
+    },
+    {
+      "variable": "dl",
+      "data_preview": "{\"pageLanguage\":\"en\",\"tvs\":\"tvs_no\",\"websiteLanguage\":\"en\",\"pageSection\":\"not_applicable\",\"pageSubSection\":\"not_applicable\",\"contentGroup\":\"not_applicable\",\"globalProduct\":\"web\",\"event\":\"datalayer-fir..."
+    },
+    {
+      "variable": "websiteGlobalVariables",
+      "data_preview": "{\n    'rates': {\n      'hideOldPrices': false\n    }"
+    },
+    {
+      "variable": "headerMenu",
+      "data_preview": "{navItems: [{\"url\":\"\\/dwarikashimalayanwellbeing\\/our-story\",\"current\":\"\",\"name\":\"Philosophy\",\"target\":\"\"}"
+    },
+    {
+      "variable": "headerConfigs",
+      "data_preview": "{\r\n      headerId: 'id-be9df8712c5343457125a28b25bd2d6c',\r\n      showSecondaryNavigation: false,\r\n      showLevelThreeNavigation: false,\r\n      secondaryNav: [],\r\n      logo: {\r\n        link: '/dwarik..."
+    },
+    {
+      "variable": "calendarSettings",
+      "data_preview": "{\n  \n    displayDateFormat:\"MM/DD/YYYY\",\n    isLargeLayout: true,\n  \n  siteLanguage: 'en',\n  firstDayOfTheWeek: 0,\n  monthsToShow: 1,\n  showDaysInNextAndPreviousMonths: false,\n  \n    minimumDaysOfStay..."
+    },
+    {
+      "variable": "bm_core_settings",
+      "data_preview": "{\n  dataContainer: 'bm-app',\n  container: 'bm-box-wrapper',\n\n  startingDate: '',\n\n  calendars: calendarSettings,\n  leadRates: {\n    showRates:  1 ,\n    showStrikeThroughRate: false,\n    displayPrice: ..."
+    },
+    {
+      "variable": "bm_ui_settings",
+      "data_preview": "{\n  dataContainer: 'bm-app',\ncontainer: 'bm-box-wrapper',\ncontainers: {\n  'header1': {\n    vertical: { \n      base: '#bm-hero-container',\n      noHero: '#no-hero',\n      collapsed: '#bm-collapsed-wrap..."
+    },
+    {
+      "variable": "GalaxyPersonalization",
+      "data_preview": "{ pageCampaigns : [],\n\tallActiveCampaigns : []}"
+    },
+    {
+      "variable": "traductionBM",
+      "data_preview": "{\n    previousMonth: 'Previous Month',\n    nextMonth: 'Next Month',\n}"
+    },
+    {
+      "variable": "validationMessages",
+      "data_preview": "{\n    required: \"This field is required.\",\n    email: \"Please enter a valid e-mail address.\",\n    url: \"Please enter a valid URL.\",\n    date: \"Please enter a valid date.\",\n}"
+    },
+    {
+      "variable": "localeSlider",
+      "data_preview": "{\n  goToNextSlide: 'Go to next slide, slide {current}"
+    },
+    {
+      "variable": "locale",
+      "data_preview": "{\n      moreMenuClosed : 'More menu closed',\n      moreMenuOpened :'More menu opened',\n      bookingMaskClosed: 'Booking mask closed',\n      bookingMaskOpened: 'Booking mask Opened'\n    }"
+    },
+    {
+      "variable": "GLXExtensions",
+      "data_preview": "{ \n      currencySwitcher: currencySwitcherConfig \n    }"
+    },
+    {
+      "variable": "gmsCalendars",
+      "data_preview": "{\n    wcag: {\n      selectedCheckInDate: \"Selected check in date is\",\n      selectedCheckOutDate: \"Selected check out date is\",\n      selectedCheckInDateText: \"This button opens the calendar to select..."
+    },
+    {
+      "variable": "gmsConfigObject",
+      "data_preview": "{\n    hotelsDefaultPhoto: 'https://via.placeholder.com/150',\n    consentTexts: {\n      popup: {\n        title: \"One more thing\",\n        button: \"Continue\"\n      }"
+    }
+  ],
+  "forms": [
+    {
+      "action": "https://dwarikas-dhulikhel.com/newsletter",
+      "method": "GET",
+      "inputs": [
+        "email"
+      ]
+    }
+  ],
+  "ajax_indicators": [],
+  "structured_data": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://www.dwarikas.com/dwarikashimalayanwellbeing",
+            "name": "Home "
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Hotel",
+      "image": "https://image-tc.galaxy.tf/wijpeg-4bv9fek0zj3g679h5gtyevhmh/8b5184d6-fe1f-4bab-a8f6-151f9ee4e670-vsco.jpg",
+      "starRating": {
+        "@type": "Rating",
+        "ratingValue": "Unrated"
+      },
+      "priceRange": "$ 319.22",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Resort Marg",
+        "addressLocality": "Dhulikhel",
+        "addressRegion": "Bagmati Province",
+        "postalCode": "45200",
+        "addressCountry": "NP"
+      },
+      "description": "",
+      "name": "Dwarika's Resort",
+      "telephone": "",
+      "email": "",
+      "url": "https://www.dwarikas.com/dwarikashimalayanwellbeing",
+      "sameAs": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "checkinTime": "",
+      "checkoutTime": "",
+      "hasMap": "https://www.google.com/maps/search/?api=1&query=27.61504, 85.57100"
+    }
+  ]
+}

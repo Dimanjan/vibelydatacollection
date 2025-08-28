@@ -1,0 +1,24 @@
+{
+  "name": "The Terraces Resort & Spa",
+  "url": "https://www.terracesresort.com/wellness",
+  "potential_apis": [],
+  "ajax_endpoints": [],
+  "data_urls": [],
+  "script_sources": [
+    "https://app.secureprivacy.ai/script/6799fcbf0375d2276722941a.js",
+    "https://www.terracesresort.com/integration-tools/rate-components/public/rates-proxy.js?v1.3.0",
+    "https://static.elfsight.com/platform/platform.js",
+    "https://www.terracesresort.com/frontend/galaxy-helpers/public/galaxy-helpers.js?v=l-e9fb2e5e-d7f7-42d6-a353-028062ffba6b",
+    "https://www.terracesresort.com/integration/tc-theme/public/js/bundle.js?v6c3c6e48233174623b05788a6a2905cf",
+    "https://www.terracesresort.com/integration/tc-ext-integrated-datalayer/public/js/bundle.js?v6c3c6e48233174623b05788a6a2905cf",
+    "https://www.terracesresort.com/integration/tc-ext-currency-switcher/public/js/bundle-ext-currency-switcher.js?v6c3c6e48233174623b05788a6a2905cf"
+  ],
+  "form_actions": [
+    {
+      "url": "https://www.terracesresort.com/newsletter-signup",
+      "method": "GET",
+      "inputs": []
+    }
+  ],
+  "network_patterns": []
+}

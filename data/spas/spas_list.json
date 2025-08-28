@@ -1,0 +1,66 @@
+[
+  {
+    "name": "The Spa at Dwarika's",
+    "url": "https://dwarikas.com/spa/",
+    "category": "hotel_spa",
+    "location": "Kathmandu",
+    "description": "Luxury spa at Dwarika's Hotel",
+    "discovered_at": "2025-07-12T00:28:21.722512"
+  },
+  {
+    "name": "Himalayan Spa",
+    "url": "https://himalayanspa.com.np/",
+    "category": "day_spa",
+    "location": "Kathmandu",
+    "description": "Traditional Himalayan spa treatments",
+    "discovered_at": "2025-07-12T00:28:21.722522"
+  },
+  {
+    "name": "Nepal Spa Center",
+    "url": "https://nepalspa.com/",
+    "category": "massage_center",
+    "location": "Kathmandu",
+    "description": "Professional massage and spa services",
+    "discovered_at": "2025-07-12T00:28:21.722524"
+  },
+  {
+    "name": "Pokhara Spa & Wellness",
+    "url": "https://pokharaspa.com/",
+    "category": "day_spa",
+    "location": "Pokhara",
+    "description": "Spa services in Pokhara",
+    "discovered_at": "2025-07-12T00:28:21.722525"
+  },
+  {
+    "name": "Kathmandu Massage Center",
+    "url": "https://kathmandumassage.com/",
+    "category": "massage_center",
+    "location": "Kathmandu",
+    "description": "Professional massage services",
+    "discovered_at": "2025-07-12T00:28:21.722526"
+  },
+  {
+    "name": "Nepal Beauty Spa",
+    "url": "https://nepalbeautyspa.com/",
+    "category": "beauty_spa",
+    "location": "Kathmandu",
+    "description": "Beauty and wellness spa services",
+    "discovered_at": "2025-07-12T00:28:21.722528"
+  },
+  {
+    "name": "Himalayan Wellness Spa",
+    "url": "https://himalayanwellness.com.np/",
+    "category": "wellness_spa",
+    "location": "Kathmandu",
+    "description": "Himalayan wellness treatments",
+    "discovered_at": "2025-07-12T00:28:21.722529"
+  },
+  {
+    "name": "Pokhara Wellness Center",
+    "url": "https://pokharawellness.com/",
+    "category": "wellness_center",
+    "location": "Pokhara",
+    "description": "Wellness and spa services in Pokhara",
+    "discovered_at": "2025-07-12T00:28:21.722530"
+  }
+]

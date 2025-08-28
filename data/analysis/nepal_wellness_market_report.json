@@ -1,0 +1,192 @@
+{
+  "report_metadata": {
+    "generated_at": "2025-07-12T00:37:11.065472",
+    "data_version": "1.0",
+    "total_centers_analyzed": 10
+  },
+  "market_overview": {
+    "total_centers": 10,
+    "geographic_distribution": {
+      "Unknown": 7,
+      "Kathmandu": 1,
+      "Multiple": 1
+    },
+    "category_breakdown": {
+      "wellness_resort": 7,
+      "hotel_spa": 1,
+      "day_spa": 1
+    }
+  },
+  "service_landscape": {
+    "total_services": 158,
+    "service_distribution": {
+      "massage": 11,
+      "spa_treatments": 7,
+      "ayurvedic": 30,
+      "yoga_meditation": 7,
+      "beauty_treatments": 3,
+      "wellness_packages": 12,
+      "fitness": 1,
+      "other": 87
+    },
+    "resort_services": {
+      "massage": 11,
+      "spa_treatments": 6,
+      "ayurvedic": 30,
+      "yoga_meditation": 7,
+      "beauty_treatments": 3,
+      "wellness_packages": 12,
+      "fitness": 1,
+      "other": 86
+    },
+    "spa_services": {
+      "massage": 0,
+      "spa_treatments": 1,
+      "ayurvedic": 0,
+      "yoga_meditation": 0,
+      "beauty_treatments": 0,
+      "wellness_packages": 0,
+      "fitness": 0,
+      "other": 1
+    }
+  },
+  "pricing_landscape": {
+    "pricing_insights": {
+      "price_range": {
+        "min": null,
+        "max": null,
+        "average": null
+      },
+      "price_categories": {
+        "budget": [],
+        "mid_range": [],
+        "premium": [],
+        "luxury": []
+      }
+    },
+    "resort_pricing_count": 0,
+    "spa_pricing_count": 0
+  },
+  "competitive_landscape": {
+    "service_richness": [
+      {
+        "name": "Ayurveda Health Home",
+        "type": "resort",
+        "category": "wellness_resort",
+        "total_services": 77,
+        "service_categories": 6
+      },
+      {
+        "name": "Summit Wellness Spa",
+        "type": "resort",
+        "category": "wellness_resort",
+        "total_services": 32,
+        "service_categories": 5
+      },
+      {
+        "name": "The Senses Spa",
+        "type": "resort",
+        "category": "wellness_resort",
+        "total_services": 15,
+        "service_categories": 5
+      },
+      {
+        "name": "Tushita Yoga Retreats",
+        "type": "resort",
+        "category": "wellness_resort",
+        "total_services": 10,
+        "service_categories": 2
+      },
+      {
+        "name": "Dwarika's Resort",
+        "type": "resort",
+        "category": "wellness_resort",
+        "total_services": 8,
+        "service_categories": 1
+      },
+      {
+        "name": "The Terraces Resort & Spa",
+        "type": "resort",
+        "category": "wellness_resort",
+        "total_services": 7,
+        "service_categories": 4
+      },
+      {
+        "name": "The Vyas Retreat",
+        "type": "resort",
+        "category": "wellness_resort",
+        "total_services": 7,
+        "service_categories": 2
+      },
+      {
+        "name": "The Spa at Dwarika's",
+        "type": "spa",
+        "category": "hotel_spa",
+        "total_services": 1,
+        "service_categories": 1
+      },
+      {
+        "name": "The Senses Spa",
+        "type": "spa",
+        "category": "day_spa",
+        "total_services": 1,
+        "service_categories": 1
+      }
+    ],
+    "unique_services": 158,
+    "service_coverage": {
+      "massage": 3,
+      "spa_treatments": 4,
+      "beauty_treatments": 2,
+      "wellness_packages": 4,
+      "other": 8,
+      "yoga_meditation": 4,
+      "fitness": 1,
+      "ayurvedic": 1
+    }
+  },
+  "data_quality": {
+    "quality_metrics": {
+      "total_centers": 9,
+      "centers_with_services": 9,
+      "centers_with_pricing": 0,
+      "centers_with_contact": 9,
+      "service_completeness": 100.0,
+      "pricing_completeness": 0.0,
+      "contact_completeness": 100.0
+    },
+    "data_sources": {
+      "detailed_summit_wellness_spa.json": 1,
+      "wordpress_api_summit_wellness_spa.json": 1,
+      "network_analysis_summit_wellness_spa.json": 1,
+      "analysis_summit_wellness_spa.json": 1,
+      "detailed_the_terraces_resort_and_spa.json": 1,
+      "network_analysis_the_terraces_resort_and_spa.json": 1,
+      "analysis_the_terraces_resort_and_spa.json": 1,
+      "detailed_dwarika's_resort.json": 1,
+      "network_analysis_dwarika's_resort.json": 1,
+      "analysis_dwarika's_resort.json": 1,
+      "detailed_ayurveda_health_home.json": 1,
+      "wordpress_api_ayurveda_health_home.json": 1,
+      "network_analysis_ayurveda_health_home.json": 1,
+      "analysis_ayurveda_health_home.json": 1,
+      "detailed_the_senses_spa.json": 1,
+      "network_analysis_the_senses_spa.json": 1,
+      "analysis_the_senses_spa.json": 1,
+      "detailed_tushita_yoga_retreats.json": 1,
+      "network_analysis_tushita_yoga_retreats.json": 1,
+      "analysis_tushita_yoga_retreats.json": 1,
+      "detailed_the_vyas_retreat.json": 1,
+      "network_analysis_the_vyas_retreat.json": 1,
+      "analysis_the_vyas_retreat.json": 1,
+      "spa_scraping": 2
+    }
+  },
+  "key_findings": {
+    "total_wellness_centers": 10,
+    "total_services": 158,
+    "unique_services": 158,
+    "service_completeness": 100.0,
+    "pricing_completeness": 0.0
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "name": "Dwarika's Resort",
+  "url": "https://dwarikas-dhulikhel.com/",
+  "title": "Dwarika’s Resort Dhulikel | Resort Hotel in Dhulikhel Nepal",
+  "description": "Discover serenity inspired by the stunning beauty of the Himalayas at the Dwarika Resort Dhulikel Kathmandu. Time to book an unforgettable stay.",
+  "contact_info": {
+    "email": [
+      "sales@dwarikas.com",
+      "info@dwarikas.com"
+    ],
+    "address": [
+      "{\"@context\":\"https:\\/\\/schema.org\",\"@type\":\"Hotel\",\"image\":\"https:\\/\\/image-tc.galaxy.tf\\/wijpeg-4bv9fek0zj3g679h5gtyevhmh\\/8b5184d6-fe1f-4bab-a8f6-151f9ee4e670-vsco.jpg\",\"starRating\":{\"@type\":\"Rating\",\"ratingValue\":\"Unrated\"},\"priceRange\":\"$ 319.22\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"Resort Marg\",\"addressLocality\":\"Dhulikhel\",\"addressRegion\":\"Bagmati Province\",\"postalCode\":\"45200\",\"addressCountry\":\"NP\"},\"description\":\"\",\"name\":\"Dwarika's Resort\",\"telephone\":\"\",\"email\":\"\",\"url\":\"https:\\/\\/www.dwarikas.com\\/dwarikashimalayanwellbeing\",\"sameAs\":[\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\"],\"checkinTime\":\"\",\"checkoutTime\":\"\",\"hasMap\":\"https:\\/\\/www.google.com\\/maps\\/search\\/?api=1&query=27.61504, 85.57100\"}",
+      "var validationMessages = { required: \"This field is required.\", email: \"Please enter a valid e-mail address.\", url: \"Please enter a valid URL.\", date: \"Please enter a valid date.\", }"
+    ]
+  },
+  "services": [
+    "A Himalayan Journery Inwards",
+    "A Himalayan Journery Inwards",
+    "The Dwarika's Himalayan Wellbeing",
+    "The Dwarika's Himalayan Wellbeing",
+    "Wellbeing Programs",
+    "Wellbeing Programs",
+    "Explore Our Suites",
+    "Explore Our Suites",
+    "Royal Suite",
+    "Royal Suite",
+    "Executive Suite Terrace",
+    "Executive Suite Terrace",
+    "Executive Suite with Garden",
+    "Junior Suite with Terrace",
+    "Junior Suite with Terrace"
+  ],
+  "pricing": [],
+  "pricing_details": [],
+  "images": [
+    "https://dwarikas-dhulikhel.com/integration/tc-theme/public/svg/svg-icons.svg",
+    "https://image-tc.galaxy.tf/wijpeg-141nppikjrf60zgu1yf0od38w/img-8189-1.jpg?width=960",
+    "https://image-tc.galaxy.tf/wijpeg-7oy1t3cq3y3rex5deyyz5o7gp/dsc03528.jpg?width=960",
+    "https://image-tc.galaxy.tf/wijpeg-c7423aqsyzx2i0vext4srkfjg/whatsapp-image-2024-09-25-at-4-32-01-pm.jpg?width=960",
+    "https://image-tc.galaxy.tf/wijpeg-deboarp7yj8px4yt7hxry8trz/img-4682.jpg?width=960"
+  ],
+  "scraped_at": "2025-07-12T00:10:10.706547"
+}

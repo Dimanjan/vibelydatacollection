@@ -1,0 +1,59 @@
+{
+  "name": "The Vyas Retreat",
+  "consolidated_at": "2025-07-12T00:22:02.445515",
+  "basic_info": {
+    "title": "The Vyas Retreat - Maharishi Ayurveda For Perfect Health & Higher States of Consciousness",
+    "url": "https://vyasretreat.com/",
+    "description": ""
+  },
+  "services": [
+    "Contact us info@vyasretreat.com",
+    "Cart",
+    "Testimonials",
+    "A vision of the property",
+    "The Vyas Retreat has the potential to support the non-profit activity of Nepal Maharishi Vedic Pandit Schools and strengthen the Vedic Tradition that is the source of Maharishi Integrated Health.",
+    "How to get there",
+    "Our Team"
+  ],
+  "pricing": [],
+  "packages": [],
+  "treatments": [],
+  "testimonials": [],
+  "contact_info": {
+    "email": [
+      "info@vyasretreat.com"
+    ],
+    "address": [
+      "Great Location in Maharishi Vastu",
+      "This is a great project to support and I think just the enviroment alone will heal people. I am excited to see Maharishi’s knowledge available in this beautiful location."
+    ]
+  },
+  "images": [
+    "https://vyasretreat.com/wp-content/uploads/2024/05/cropped-Banner-VR.jpg",
+    "https://vyasretreat.com/wp-content/uploads/2024/07/cropped-output-onlinepngtools-8.png",
+    "https://vyasretreat.com/wp-content/uploads/2024/07/cropped-New-VR-logo-MIH.png"
+  ],
+  "api_data": {},
+  "network_analysis": {
+    "potential_apis": [
+      {
+        "url": "https://vyasretreat.com/wp-json/wp/v2/posts",
+        "status": 200,
+        "content_type": "application/json; charset=UTF-8",
+        "content_preview": "[]"
+      },
+      {
+        "url": "https://vyasretreat.com/wp-json/wp/v2/pages",
+        "status": 200,
+        "content_type": "application/json; charset=UTF-8",
+        "content_preview": "�@\u0011\u0000d���z��n\tB�>f�Ig���(2���@�^�!�Z�o?Tx���B��*���8BL�D(�) T@�\u0000��Dn\u0013�B�1�ն{�\u0014\u0001A�fR'��\u0017�\u000e��Ǉ\u0002\u001d�`�����ܾ*w�_vw�ݶ�n1@�N�d�NG?{��\u000b&\tN�8�q0�����e�ğ��ܴ:Q�~�^N�==>>�@���H���\r�\u0017��\u0002�8�X�\r\u001c��3\u0016��m�X��՟\u000eX��Q��Ƚ`..."
+      }
+    ],
+    "ajax_endpoints": []
+  },
+  "data_sources": [
+    "detailed_the_vyas_retreat.json",
+    "network_analysis_the_vyas_retreat.json",
+    "analysis_the_vyas_retreat.json"
+  ]
+}

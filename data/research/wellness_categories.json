@@ -1,0 +1,165 @@
+{
+  "wellness_categories": [
+    {
+      "category": "resorts",
+      "description": "Wellness resorts and hotels with spa facilities",
+      "subcategories": [
+        "wellness resorts",
+        "spa resorts",
+        "ayurvedic resorts",
+        "yoga resorts",
+        "meditation resorts"
+      ],
+      "priority": 1,
+      "status": "completed"
+    },
+    {
+      "category": "spas",
+      "description": "Standalone spa centers and massage facilities",
+      "subcategories": [
+        "day spas",
+        "massage centers",
+        "beauty spas",
+        "medical spas",
+        "hotel spas"
+      ],
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "category": "yoga_studios",
+      "description": "Yoga and meditation centers",
+      "subcategories": [
+        "yoga studios",
+        "meditation centers",
+        "pilates studios",
+        "mindfulness centers",
+        "yoga retreats"
+      ],
+      "priority": 3,
+      "status": "pending"
+    },
+    {
+      "category": "ayurvedic_centers",
+      "description": "Ayurvedic clinics and treatment centers",
+      "subcategories": [
+        "ayurvedic clinics",
+        "panchakarma centers",
+        "ayurvedic hospitals",
+        "herbal medicine centers",
+        "ayurvedic pharmacies"
+      ],
+      "priority": 4,
+      "status": "pending"
+    },
+    {
+      "category": "retreats",
+      "description": "Wellness and spiritual retreats",
+      "subcategories": [
+        "wellness retreats",
+        "spiritual retreats",
+        "detox retreats",
+        "healing retreats",
+        "nature retreats"
+      ],
+      "priority": 5,
+      "status": "pending"
+    },
+    {
+      "category": "salons",
+      "description": "Beauty and wellness salons",
+      "subcategories": [
+        "beauty salons",
+        "hair salons",
+        "nail salons",
+        "wellness salons",
+        "organic salons"
+      ],
+      "priority": 6,
+      "status": "pending"
+    },
+    {
+      "category": "fitness_centers",
+      "description": "Health and fitness facilities",
+      "subcategories": [
+        "gyms",
+        "fitness centers",
+        "wellness centers",
+        "health clubs",
+        "sports centers"
+      ],
+      "priority": 7,
+      "status": "pending"
+    },
+    {
+      "category": "clinics",
+      "description": "Alternative medicine and wellness clinics",
+      "subcategories": [
+        "naturopathic clinics",
+        "homeopathic clinics",
+        "acupuncture clinics",
+        "chiropractic clinics",
+        "holistic clinics"
+      ],
+      "priority": 8,
+      "status": "pending"
+    }
+  ],
+  "data_fields": {
+    "basic_info": [
+      "name",
+      "url",
+      "description",
+      "category",
+      "subcategory"
+    ],
+    "contact_info": [
+      "phone",
+      "email",
+      "address",
+      "location",
+      "coordinates"
+    ],
+    "services": [
+      "service_name",
+      "description",
+      "duration",
+      "price",
+      "category"
+    ],
+    "packages": [
+      "package_name",
+      "description",
+      "duration",
+      "price",
+      "inclusions"
+    ],
+    "facilities": [
+      "facility_name",
+      "description",
+      "availability"
+    ],
+    "reviews": [
+      "rating",
+      "review_text",
+      "reviewer_name",
+      "date",
+      "source"
+    ],
+    "operating_hours": [
+      "day",
+      "open_time",
+      "close_time",
+      "notes"
+    ]
+  },
+  "search_sources": [
+    "Google Maps",
+    "TripAdvisor",
+    "Facebook",
+    "Instagram",
+    "Nepal Tourism Board",
+    "Local directories",
+    "Industry associations"
+  ]
+} 

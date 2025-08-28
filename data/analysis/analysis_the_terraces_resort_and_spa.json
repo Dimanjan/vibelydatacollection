@@ -1,0 +1,106 @@
+{
+  "name": "The Terraces Resort & Spa",
+  "url": "https://www.terracesresort.com/wellness",
+  "page_title": "Wellness Retreat and Spa Nepal | The Terraces Kathmandu",
+  "meta_description": "Discover the ultimate wellness retreat at The Terrace. Pamper in rejuvenating treatments, yoga classes, and meditation sessions in a serene atmosphere.",
+  "scripts": [
+    "https://app.secureprivacy.ai/script/6799fcbf0375d2276722941a.js",
+    "https://www.terracesresort.com/integration-tools/rate-components/public/rates-proxy.js?v1.3.0",
+    "https://static.elfsight.com/platform/platform.js",
+    "https://www.terracesresort.com/frontend/galaxy-helpers/public/galaxy-helpers.js?v=l-e9fb2e5e-d7f7-42d6-a353-028062ffba6b",
+    "https://www.terracesresort.com/integration/tc-theme/public/js/bundle.js?v6c3c6e48233174623b05788a6a2905cf",
+    "https://www.terracesresort.com/integration/tc-ext-integrated-datalayer/public/js/bundle.js?v6c3c6e48233174623b05788a6a2905cf",
+    "https://www.terracesresort.com/integration/tc-ext-currency-switcher/public/js/bundle-ext-currency-switcher.js?v6c3c6e48233174623b05788a6a2905cf"
+  ],
+  "api_endpoints": [],
+  "data_sources": [
+    {
+      "variable": "galaxyInfo",
+      "data_preview": "{\n\t\twebsite_id: 12179,\n\t    tvs: 1,\n\t    cms_id: 367885,\n\t    iso: \"en_US\",\n\t    local: \"en\",\n\t    traduction_id: 1,\n\t    env: \"prod\",\n\t    domain_unique_id: \"322d0743b7fee0d240d422f6f68a0daa\",\n\t    p..."
+    },
+    {
+      "variable": "tcIntegratedDatalayerConfig",
+      "data_preview": "{\n    website: {\n  name: \"Terraces Resort & Spa\",\n  type: '3',\n  tvs: '2',\n  nbHotel: \n\n  '2'\n\n\n ,\n}"
+    },
+    {
+      "variable": "GLXExtensions",
+      "data_preview": "{ tcIntegratedDataLayer: { isEnabled: true, config: tcIntegratedDatalayerConfig }"
+    },
+    {
+      "variable": "ts_analytics",
+      "data_preview": "{\"booking_engine_hotel_id\":\"9878376\",\"hotel_bid\":1182126,\"master_brand_bid\":\"\",\"brand_bid\":\"\",\"master_brand_chain_id\":\"\"}"
+    },
+    {
+      "variable": "dl",
+      "data_preview": "{\"pageLanguage\":\"en\",\"tvs\":\"tvs_yes\",\"websiteLanguage\":\"en\",\"pageSection\":\"not_applicable\",\"pageSubSection\":\"not_applicable\",\"contentGroup\":\"not_applicable\",\"globalProduct\":\"web\",\"event\":\"datalayer-fi..."
+    },
+    {
+      "variable": "websiteGlobalVariables",
+      "data_preview": "{\n    'rates': {\n      'hideOldPrices': false\n    }"
+    },
+    {
+      "variable": "headerMenu",
+      "data_preview": "{navItems: [{\"url\":\"\\/\",\"name\":\"Home\",\"current\":\"\",\"target\":\"\"}"
+    },
+    {
+      "variable": "headerConfigs",
+      "data_preview": "{\r\n      headerId: 'id-0ba6595f0f84b71f79fcf7e6322d6abc',\r\n      showSecondaryNavigation: false,\r\n      showLevelThreeNavigation: false,\r\n      secondaryNav: [],\r\n      logo: {\r\n        link: '/',\r\n  ..."
+    },
+    {
+      "variable": "calendarSettings",
+      "data_preview": "{\n  \n    displayDateFormat:\"MM/DD/YYYY\",\n    isLargeLayout: false,\n  \n  siteLanguage: 'en',\n  firstDayOfTheWeek: 0,\n  monthsToShow: 1,\n  showDaysInNextAndPreviousMonths: false,\n  \n    minimumDaysOfSta..."
+    },
+    {
+      "variable": "bm_core_settings",
+      "data_preview": "{\n  dataContainer: 'bm-app',\n  container: 'bm-box-wrapper',\n\n  startingDate: '',\n\n  calendars: calendarSettings,\n  leadRates: {\n    showRates:  1 ,\n    showStrikeThroughRate: false,\n    displayPrice: ..."
+    },
+    {
+      "variable": "bm_ui_settings",
+      "data_preview": "{\n  dataContainer: 'bm-app',\ncontainer: 'bm-box-wrapper',\ncontainers: {\n  'header1': {\n    vertical: { \n      base: '#bm-hero-container',\n      noHero: '#no-hero',\n      collapsed: '#bm-collapsed-wrap..."
+    },
+    {
+      "variable": "traductionBM",
+      "data_preview": "{\n    previousMonth: 'Previous Month',\n    nextMonth: 'Next Month',\n}"
+    },
+    {
+      "variable": "validationMessages",
+      "data_preview": "{\n    required: \"This field is required.\",\n    email: \"Please enter a valid e-mail address.\",\n    url: \"Please enter a valid URL.\",\n    date: \"Please enter a valid date.\",\n}"
+    },
+    {
+      "variable": "GLXExtensions",
+      "data_preview": "{ \n      currencySwitcher: currencySwitcherConfig \n    }"
+    }
+  ],
+  "forms": [
+    {
+      "action": "https://www.terracesresort.com/newsletter-signup",
+      "method": "GET",
+      "inputs": []
+    }
+  ],
+  "ajax_indicators": [],
+  "structured_data": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://www.terracesresort.com/",
+            "name": "Home"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://www.terracesresort.com/wellness",
+            "name": "Wellness"
+          }
+        }
+      ]
+    }
+  ]
+}

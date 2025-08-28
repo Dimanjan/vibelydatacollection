@@ -1,0 +1,31 @@
+{
+  "name": "Ayurveda Health Home",
+  "url": "https://ayurveda.com.np/",
+  "potential_apis": [
+    {
+      "url": "https://ayurveda.com.np/wp-json/wp/v2/posts",
+      "status": 200,
+      "content_type": "application/json; charset=UTF-8",
+      "content_preview": "[{\"id\":17040,\"date\":\"2024-05-15T07:52:32\",\"date_gmt\":\"2024-05-15T02:07:32\",\"guid\":{\"rendered\":\"https:\\/\\/ayurveda.com.np\\/?p=17040\"},\"modified\":\"2024-05-27T08:56:57\",\"modified_gmt\":\"2024-05-27T03:11:5..."
+    },
+    {
+      "url": "https://ayurveda.com.np/wp-json/wp/v2/pages",
+      "status": 200,
+      "content_type": "application/json; charset=UTF-8",
+      "content_preview": "[{\"id\":20524,\"date\":\"2024-12-01T22:23:44\",\"date_gmt\":\"2024-12-01T16:38:44\",\"guid\":{\"rendered\":\"https:\\/\\/ayurveda.com.np\\/?page_id=20524\"},\"modified\":\"2024-12-01T22:23:49\",\"modified_gmt\":\"2024-12-01T1..."
+    }
+  ],
+  "ajax_endpoints": [
+    "https://ayurveda.com.np/login_74392?action=googlesitekit_auth",
+    "https://ayurveda.com.np/wp-content/plugins/litespeed-cache/guest.vary.php"
+  ],
+  "data_urls": [],
+  "script_sources": [
+    "https://cdn.gtranslate.net/widgets/latest/float.js?ver=2c5cb2930b562b1c4aac0f0748d80ffb",
+    "https://cdn.gtranslate.net/widgets/latest/float.js?ver=2c5cb2930b562b1c4aac0f0748d80ffb"
+  ],
+  "form_actions": [],
+  "network_patterns": [
+    "api"
+  ]
+}

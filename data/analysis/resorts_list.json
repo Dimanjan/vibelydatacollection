@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Summit Wellness Spa",
+    "url": "https://summitwellness.com.np/",
+    "type": "spa",
+    "location": "Kathmandu"
+  },
+  {
+    "name": "The Terraces Resort & Spa",
+    "url": "https://www.terracesresort.com/wellness",
+    "type": "resort",
+    "location": "Kathmandu"
+  },
+  {
+    "name": "Dwarika's Resort",
+    "url": "https://dwarikas-dhulikhel.com/",
+    "type": "resort",
+    "location": "Dhulikhel"
+  },
+  {
+    "name": "Ayurveda Health Home",
+    "url": "https://ayurveda.com.np/",
+    "type": "retreat",
+    "location": "Kathmandu"
+  },
+  {
+    "name": "The Senses Spa",
+    "url": "https://www.thesensesspa.com/",
+    "type": "spa",
+    "location": "Multiple (Chitwan, Birgunj)"
+  },
+  {
+    "name": "Tushita Yoga Retreats",
+    "url": "https://www.tushitanepal.com/",
+    "type": "retreat",
+    "location": "Pokhara"
+  },
+  {
+    "name": "The Vyas Retreat",
+    "url": "https://vyasretreat.com/",
+    "type": "retreat",
+    "location": "Pokhara"
+  }
+] 

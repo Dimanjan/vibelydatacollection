@@ -1,0 +1,23 @@
+{
+  "name": "The Vyas Retreat",
+  "url": "https://vyasretreat.com/",
+  "potential_apis": [
+    {
+      "url": "https://vyasretreat.com/wp-json/wp/v2/posts",
+      "status": 200,
+      "content_type": "application/json; charset=UTF-8",
+      "content_preview": "[]"
+    },
+    {
+      "url": "https://vyasretreat.com/wp-json/wp/v2/pages",
+      "status": 200,
+      "content_type": "application/json; charset=UTF-8",
+      "content_preview": "�@\u0011\u0000d���z��n\tB�>f�Ig���(2���@�^�!�Z�o?Tx���B��*���8BL�D(�) T@�\u0000��Dn\u0013�B�1�ն{�\u0014\u0001A�fR'��\u0017�\u000e��Ǉ\u0002\u001d�`�����ܾ*w�_vw�ݶ�n1@�N�d�NG?{��\u000b&\tN�8�q0�����e�ğ��ܴ:Q�~�^N�==>>�@���H���\r�\u0017��\u0002�8�X�\r\u001c��3\u0016��m�X��՟\u000eX��Q��Ƚ`..."
+    }
+  ],
+  "ajax_endpoints": [],
+  "data_urls": [],
+  "script_sources": [],
+  "form_actions": [],
+  "network_patterns": []
+}

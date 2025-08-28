@@ -1,0 +1,88 @@
+{
+  "scraping_session": {
+    "date": "2025-07-12",
+    "total_resorts": 7,
+    "successful_scrapes": 7,
+    "failed_scrapes": 0,
+    "scraping_duration": "~14 seconds"
+  },
+  "resorts_data": [
+    {
+      "name": "Summit Wellness Spa",
+      "type": "spa",
+      "location": "Kathmandu",
+      "services_count": 15,
+      "pricing_items": 10,
+      "has_contact_info": true,
+      "has_images": true
+    },
+    {
+      "name": "The Terraces Resort & Spa",
+      "type": "resort",
+      "location": "Kathmandu",
+      "services_count": 8,
+      "pricing_items": 0,
+      "has_contact_info": true,
+      "has_images": true
+    },
+    {
+      "name": "Dwarika's Resort",
+      "type": "resort",
+      "location": "Dhulikhel",
+      "services_count": 15,
+      "pricing_items": 0,
+      "has_contact_info": true,
+      "has_images": true
+    },
+    {
+      "name": "Ayurveda Health Home",
+      "type": "retreat",
+      "location": "Kathmandu",
+      "services_count": 3,
+      "pricing_items": 0,
+      "has_contact_info": true,
+      "has_images": true
+    },
+    {
+      "name": "The Senses Spa",
+      "type": "spa",
+      "location": "Multiple (Chitwan, Birgunj)",
+      "services_count": 15,
+      "pricing_items": 10,
+      "has_contact_info": true,
+      "has_images": true
+    },
+    {
+      "name": "Tushita Yoga Retreats",
+      "type": "retreat",
+      "location": "Pokhara",
+      "services_count": 10,
+      "pricing_items": 0,
+      "has_contact_info": true,
+      "has_images": true
+    },
+    {
+      "name": "The Vyas Retreat",
+      "type": "retreat",
+      "location": "Pokhara",
+      "services_count": 7,
+      "pricing_items": 0,
+      "has_contact_info": true,
+      "has_images": true
+    }
+  ],
+  "data_quality": {
+    "total_services_extracted": 73,
+    "total_pricing_items": 20,
+    "resorts_with_pricing": 2,
+    "resorts_with_contact_info": 7,
+    "resorts_with_images": 7
+  },
+  "next_steps": [
+    "Expand to more resorts and wellness centers",
+    "Add review/rating scraping from TripAdvisor/Google",
+    "Implement data validation and cleaning",
+    "Create data visualization dashboard",
+    "Set up automated periodic scraping"
+  ]
+} 

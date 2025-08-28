@@ -1,0 +1,57 @@
+{
+  "name": "The Senses Spa",
+  "url": "https://www.thesensesspa.com/",
+  "title": "Welcome To The Senses Spa",
+  "description": "Welcome To The Senses Spa",
+  "contact_info": {
+    "phone": [
+      "+977 9801492524",
+      "+977 9801467036"
+    ],
+    "email": [
+      "info@thesensesspa.com"
+    ],
+    "address": [
+      "Massages addresses many issues on muscles, nerves and ligaments on human body. Back pain, neck and shoulder problem, Sciatica and knees issues are eventually cured by regular massages therapy. Massage regulates blood circulation. It helps to detox toxin from under skin. Massage makes the skin smoother and keeps the wrinkle free. Regular massage practice keeps people young and healthy.",
+      "Address"
+    ]
+  },
+  "services": [
+    "Meet The Expert.",
+    "Body Therapy.",
+    "Beauty and Salon Services.",
+    "Yoga and Meditation.",
+    "Sauna and Steam.",
+    "Popular Products.",
+    "Vanilla",
+    "Digital Paintings",
+    "Scented Soaps",
+    "Massage Oil",
+    "Videos.",
+    "Blog.",
+    "Career in Spa & Wellness",
+    "SPA in Nepal",
+    "What is Ayurveda?"
+  ],
+  "pricing": [],
+  "pricing_details": [
+    "NPR 450",
+    "NPR 0.00",
+    "$298.00",
+    "NPR 350.00",
+    "NPR 500",
+    "$49.00",
+    "$149.00",
+    "NPR 150.00",
+    "$ 0.00",
+    "$129.00"
+  ],
+  "images": [
+    "https://www.thesensesspa.com/images/preference/joSnM-logo.png",
+    "https://www.thesensesspa.com/images/preference/joSnM-logo.png",
+    "https://www.thesensesspa.com/images/Krishna-Dahal.jpg",
+    "https://www.thesensesspa.com/images/massage.jpg",
+    "https://www.thesensesspa.com/images/beauty.jpg"
+  ],
+  "scraped_at": "2025-07-12T00:10:19.746650"
+}

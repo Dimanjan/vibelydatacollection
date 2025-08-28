@@ -1,0 +1,59 @@
+{
+  "name": "The Senses Spa",
+  "consolidated_at": "2025-07-12T00:22:02.444978",
+  "basic_info": {
+    "title": "Welcome To The Senses Spa",
+    "url": "https://www.thesensesspa.com/",
+    "description": "Welcome To The Senses Spa"
+  },
+  "services": [
+    "SPA in Nepal",
+    "Blog.",
+    "Vanilla",
+    "Digital Paintings",
+    "Career in Spa & Wellness",
+    "Scented Soaps",
+    "Beauty and Salon Services.",
+    "Videos.",
+    "Yoga and Meditation.",
+    "Sauna and Steam.",
+    "Massage Oil",
+    "What is Ayurveda?",
+    "Popular Products.",
+    "Meet The Expert.",
+    "Body Therapy."
+  ],
+  "pricing": [],
+  "packages": [],
+  "treatments": [],
+  "testimonials": [],
+  "contact_info": {
+    "phone": [
+      "+977 9801492524",
+      "+977 9801467036"
+    ],
+    "email": [
+      "info@thesensesspa.com"
+    ],
+    "address": [
+      "Massages addresses many issues on muscles, nerves and ligaments on human body. Back pain, neck and shoulder problem, Sciatica and knees issues are eventually cured by regular massages therapy. Massage regulates blood circulation. It helps to detox toxin from under skin. Massage makes the skin smoother and keeps the wrinkle free. Regular massage practice keeps people young and healthy.",
+      "Address"
+    ]
+  },
+  "images": [
+    "https://www.thesensesspa.com/images/massage.jpg",
+    "https://www.thesensesspa.com/images/Krishna-Dahal.jpg",
+    "https://www.thesensesspa.com/images/preference/joSnM-logo.png",
+    "https://www.thesensesspa.com/images/beauty.jpg"
+  ],
+  "api_data": {},
+  "network_analysis": {
+    "potential_apis": [],
+    "ajax_endpoints": []
+  },
+  "data_sources": [
+    "detailed_the_senses_spa.json",
+    "network_analysis_the_senses_spa.json",
+    "analysis_the_senses_spa.json"
+  ]
+}

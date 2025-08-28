@@ -1,0 +1,311 @@
+{
+  "name": "Summit Wellness Spa",
+  "url": "https://summitwellness.com.np/",
+  "page_title": "Summit Wellness - Best Spa and Massage Service in Kathmandu",
+  "meta_description": "We Summit Wellness located at Kathmandu provide you the best spa and massage services. Experience serene, tranquil and harmonious atmosphere in summit wellness",
+  "scripts": [
+    "https://summitwellness.com.np/wp-includes/js/jquery/jquery.min.js?ver=3.6.4",
+    "https://summitwellness.com.np/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.0",
+    "https://summitwellness.com.np/wp-content/plugins/elementor/assets/lib/font-awesome/js/v4-shims.min.js?ver=3.14.1",
+    "https://www.jscache.com/wejs?wtype=socialButtonBubbles&uniq=497&locationId=12821090&color=green&size=rect&lang=en_US&display_version=2",
+    "https://summitwellness.com.np/wp-content/plugins/essential-blocks/assets/js/eb-blocks-localize.js?ver=4.1.5",
+    "https://summitwellness.com.np/wp-content/plugins/contact-form-7/includes/swv/js/index.js?ver=5.7.7",
+    "https://summitwellness.com.np/wp-content/plugins/contact-form-7/includes/js/index.js?ver=5.7.7",
+    "https://summitwellness.com.np/wp-content/plugins/flexy-breadcrumb/public/js/flexy-breadcrumb-public.js?ver=1.2.1",
+    "https://summitwellness.com.np/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.min.js?ver=2.7.0-wc.7.9.0",
+    "https://summitwellness.com.np/wp-content/plugins/woocommerce/assets/js/frontend/add-to-cart.min.js?ver=7.9.0",
+    "https://summitwellness.com.np/wp-content/plugins/woocommerce/assets/js/js-cookie/js.cookie.min.js?ver=2.1.4-wc.7.9.0",
+    "https://summitwellness.com.np/wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.min.js?ver=7.9.0",
+    "https://summitwellness.com.np/wp-content/plugins/essential-addons-for-elementor-lite/assets/front-end/js/view/general.min.js?ver=5.8.3",
+    "https://summitwellness.com.np/wp-content/uploads/essential-addons-elementor/eael-15.js?ver=1751467116",
+    "https://summitwellness.com.np/wp-includes/js/imagesloaded.min.js?ver=4.1.4",
+    "https://summitwellness.com.np/wp-includes/js/masonry.min.js?ver=4.2.2",
+    "https://summitwellness.com.np/wp-content/plugins/ht-builder/assets/js/htbuilder.js?ver=1.3.0",
+    "https://summitwellness.com.np/wp-content/themes/lt/js/navigation.js?ver=1.0.0",
+    "https://summitwellness.com.np/wp-content/themes/lt/js/script.js",
+    "https://summitwellness.com.np/wp-content/plugins/elementskit-lite/libs/framework/assets/js/frontend-script.js?ver=2.9.0",
+    "https://summitwellness.com.np/wp-content/plugins/elementskit-lite/widgets/init/assets/js/widget-scripts.js?ver=2.9.0",
+    "https://summitwellness.com.np/wp-content/plugins/happy-elementor-addons/assets/js/happy-addons.min.js?ver=3.8.5",
+    "https://summitwellness.com.np/wp-content/plugins/header-footer-elementor/inc/js/frontend.js?ver=1.6.14",
+    "https://summitwellness.com.np/wp-content/plugins/fluentform/assets/libs/jquery.mask.min.js?ver=6.2.6",
+    "https://summitwellness.com.np/wp-content/plugins/elementor/assets/lib/flatpickr/flatpickr.min.js?ver=4.1.4",
+    "https://summitwellness.com.np/wp-content/plugins/fluentform/assets/js/form-submission.js?ver=5.0.7",
+    "https://summitwellness.com.np/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=3.14.1",
+    "https://summitwellness.com.np/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=3.14.1",
+    "https://summitwellness.com.np/wp-content/plugins/elementor/assets/lib/waypoints/waypoints.min.js?ver=4.0.2",
+    "https://summitwellness.com.np/wp-includes/js/jquery/ui/core.min.js?ver=1.13.2",
+    "https://summitwellness.com.np/wp-content/plugins/elementor/assets/lib/swiper/swiper.min.js?ver=5.3.6",
+    "https://summitwellness.com.np/wp-content/plugins/elementor/assets/lib/share-link/share-link.min.js?ver=3.14.1",
+    "https://summitwellness.com.np/wp-content/plugins/elementor/assets/lib/dialog/dialog.min.js?ver=4.9.0",
+    "https://summitwellness.com.np/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=3.14.1",
+    "https://summitwellness.com.np/wp-content/plugins/elementskit-lite/widgets/init/assets/js/animate-circle.min.js?ver=2.9.0",
+    "https://summitwellness.com.np/wp-content/plugins/elementskit-lite/widgets/init/assets/js/elementor.js?ver=2.9.0",
+    "https://summitwellness.com.np/wp-content/plugins/elementor/assets/js/preloaded-modules.min.js?ver=3.14.1",
+    "https://summitwellness.com.np/wp-includes/js/underscore.min.js?ver=1.13.4",
+    "https://summitwellness.com.np/wp-includes/js/wp-util.min.js?ver=6.2.6",
+    "https://summitwellness.com.np/wp-content/plugins/wpforms-lite/assets/js/integrations/elementor/frontend.min.js?ver=1.8.2.3",
+    "https://summitwellness.com.np/wp-content/plugins/woocommerce/assets/js/frontend/add-to-cart-variation.min.js?ver=7.9.0",
+    "https://summitwellness.com.np/wp-content/plugins/woocommerce/assets/js/frontend/single-product.min.js?ver=7.9.0"
+  ],
+  "api_endpoints": [],
+  "data_sources": [
+    {
+      "variable": "_wpemojiSettings",
+      "data_preview": "{\"baseUrl\":\"https:\\/\\/s.w.org\\/images\\/core\\/emoji\\/14.0.0\\/72x72\\/\",\"ext\":\".png\",\"svgUrl\":\"https:\\/\\/s.w.org\\/images\\/core\\/emoji\\/14.0.0\\/svg\\/\",\"svgExt\":\".svg\",\"source\":{\"concatemoji\":\"https:\\/\\/su..."
+    },
+    {
+      "variable": "fluent_form_ff_form_instance_6_1",
+      "data_preview": "{\"id\":\"6\",\"settings\":{\"layout\":{\"labelPlacement\":\"top\",\"helpMessagePlacement\":\"with_label\",\"errorMessagePlacement\":\"inline\",\"asteriskPlacement\":\"asterisk-right\"}"
+    },
+    {
+      "variable": "eb_conditional_localize",
+      "data_preview": "{\"editor_type\":\"\"}"
+    },
+    {
+      "variable": "EssentialBlocksLocalize",
+      "data_preview": "{\"eb_plugins_url\":\"https:\\/\\/summitwellness.com.np\\/wp-content\\/plugins\\/essential-blocks\\/\",\"eb_wp_version\":\"6.2\",\"eb_version\":\"4.1.5\",\"eb_admin_url\":\"https:\\/\\/summitwellness.com.np\\/wp-admin\\/\",\"re..."
+    },
+    {
+      "variable": "wpcf7",
+      "data_preview": "{\"api\":{\"root\":\"https:\\/\\/summitwellness.com.np\\/wp-json\\/\",\"namespace\":\"contact-form-7\\/v1\"}"
+    },
+    {
+      "variable": "wc_add_to_cart_params",
+      "data_preview": "{\"ajax_url\":\"\\/wp-admin\\/admin-ajax.php\",\"wc_ajax_url\":\"\\/?wc-ajax=%%endpoint%%\",\"i18n_view_cart\":\"View cart\",\"cart_url\":\"https:\\/\\/summitwellness.com.np\\/cart\\/\",\"is_cart\":\"\",\"cart_redirect_after_add..."
+    },
+    {
+      "variable": "woocommerce_params",
+      "data_preview": "{\"ajax_url\":\"\\/wp-admin\\/admin-ajax.php\",\"wc_ajax_url\":\"\\/?wc-ajax=%%endpoint%%\"}"
+    },
+    {
+      "variable": "localize",
+      "data_preview": "{\"ajaxurl\":\"https:\\/\\/summitwellness.com.np\\/wp-admin\\/admin-ajax.php\",\"nonce\":\"77bc3304b5\",\"i18n\":{\"added\":\"Added \",\"compare\":\"Compare\",\"loading\":\"Loading...\"}"
+    },
+    {
+      "variable": "elementskit",
+      "data_preview": "{\n\t\t\tresturl: 'https://summitwellness.com.np/wp-json/elementskit/v1/',\n\t\t}"
+    },
+    {
+      "variable": "HappyLocalize",
+      "data_preview": "{\"ajax_url\":\"https:\\/\\/summitwellness.com.np\\/wp-admin\\/admin-ajax.php\",\"nonce\":\"bcbb448352\",\"pdf_js_lib\":\"https:\\/\\/summitwellness.com.np\\/wp-content\\/plugins\\/happy-elementor-addons\\/assets\\/vendor\\..."
+    },
+    {
+      "variable": "fluentFormVars",
+      "data_preview": "{\"ajaxUrl\":\"https:\\/\\/summitwellness.com.np\\/wp-admin\\/admin-ajax.php\",\"forms\":[],\"step_text\":\"Step %activeStep% of %totalStep% - %stepTitle%\",\"is_rtl\":\"\",\"date_i18n\":{\"previousMonth\":\"Previous Month\"..."
+    },
+    {
+      "variable": "elementorFrontendConfig",
+      "data_preview": "{\"environmentMode\":{\"edit\":false,\"wpPreview\":false,\"isScriptDebug\":false}"
+    },
+    {
+      "variable": "ekit_config",
+      "data_preview": "{\"ajaxurl\":\"https:\\/\\/summitwellness.com.np\\/wp-admin\\/admin-ajax.php\",\"nonce\":\"ebdf053edc\"}"
+    },
+    {
+      "variable": "_wpUtilSettings",
+      "data_preview": "{\"ajax\":{\"url\":\"\\/wp-admin\\/admin-ajax.php\"}"
+    },
+    {
+      "variable": "wpformsElementorVars",
+      "data_preview": "{\"captcha_provider\":\"recaptcha\",\"recaptcha_type\":\"v2\"}"
+    },
+    {
+      "variable": "wc_add_to_cart_variation_params",
+      "data_preview": "{\"wc_ajax_url\":\"\\/?wc-ajax=%%endpoint%%\",\"i18n_no_matching_variations_text\":\"Sorry, no products matched your selection. Please choose a different combination.\",\"i18n_make_a_selection_text\":\"Please sel..."
+    },
+    {
+      "variable": "wc_single_product_params",
+      "data_preview": "{\"i18n_required_rating_text\":\"Please select a rating\",\"review_rating_required\":\"yes\",\"flexslider\":{\"rtl\":false,\"animation\":\"slide\",\"smoothHeight\":true,\"directionNav\":false,\"controlNav\":\"thumbnails\",\"s..."
+    },
+    {
+      "variable": "config",
+      "data_preview": "{\"dateFormat\":\"d\\/m\\/Y\",\"enableTime\":false,\"noCalendar\":false,\"disableMobile\":true,\"time_24hr\":false}"
+    }
+  ],
+  "forms": [
+    {
+      "action": "https://summitwellness.com.np",
+      "method": "get",
+      "inputs": [
+        "s"
+      ]
+    },
+    {
+      "action": "https://summitwellness.com.np/",
+      "method": "POST",
+      "inputs": [
+        "__fluent_form_embded_post_id",
+        "_fluentform_6_fluentformnonce",
+        "_wp_http_referer",
+        "input_text",
+        "email",
+        "input_mask_3",
+        "datetime"
+      ]
+    },
+    {
+      "action": "https://summitwellness.com.np/#wpcf7-f1129-p15-o1",
+      "method": "post",
+      "inputs": [
+        "_wpcf7",
+        "_wpcf7_version",
+        "_wpcf7_locale",
+        "_wpcf7_unit_tag",
+        "_wpcf7_container_post",
+        "_wpcf7_posted_data_hash",
+        "your-email",
+        ""
+      ]
+    }
+  ],
+  "ajax_indicators": [
+    "ajax"
+  ],
+  "structured_data": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Place",
+          "@id": "https://summitwellness.com.np/#place",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Paknajol-16",
+            "addressLocality": "Kathmandu",
+            "addressRegion": "Bagmati",
+            "postalCode": "44600",
+            "addressCountry": "Nepal"
+          }
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://summitwellness.com.np/#organization",
+          "name": "Summit Wellness",
+          "url": "https://summitwellness.com.np",
+          "sameAs": [
+            "https://www.facebook.com/Summiwellness"
+          ],
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Paknajol-16",
+            "addressLocality": "Kathmandu",
+            "addressRegion": "Bagmati",
+            "postalCode": "44600",
+            "addressCountry": "Nepal"
+          },
+          "logo": {
+            "@type": "ImageObject",
+            "@id": "https://summitwellness.com.np/#logo",
+            "url": "https://summitwellness.com.np/wp-content/uploads/2023/06/summitwelness-logo.png",
+            "contentUrl": "https://summitwellness.com.np/wp-content/uploads/2023/06/summitwelness-logo.png",
+            "caption": "Summit Wellness",
+            "inLanguage": "en-US",
+            "width": "300",
+            "height": "251"
+          },
+          "contactPoint": [
+            {
+              "@type": "ContactPoint",
+              "telephone": "+977-9851147867",
+              "contactType": "customer support"
+            },
+            {
+              "@type": "ContactPoint",
+              "telephone": "+977-014255099",
+              "contactType": "customer support"
+            }
+          ],
+          "location": {
+            "@id": "https://summitwellness.com.np/#place"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://summitwellness.com.np/#website",
+          "url": "https://summitwellness.com.np",
+          "name": "Summit Wellness",
+          "publisher": {
+            "@id": "https://summitwellness.com.np/#organization"
+          },
+          "inLanguage": "en-US",
+          "potentialAction": {
+            "@type": "SearchAction",
+            "target": "https://summitwellness.com.np/?s={search_term_string}",
+            "query-input": "required name=search_term_string"
+          }
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://summitwellness.com.np/wp-content/uploads/2020/09/Relaxed-1.svg",
+          "url": "https://summitwellness.com.np/wp-content/uploads/2020/09/Relaxed-1.svg",
+          "width": "200",
+          "height": "200",
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://summitwellness.com.np/#webpage",
+          "url": "https://summitwellness.com.np/",
+          "name": "Summit Wellness - Best Spa and Massage Service in Kathmandu",
+          "datePublished": "2020-09-14T12:28:04+05:45",
+          "dateModified": "2025-07-02T14:38:36+05:45",
+          "about": {
+            "@id": "https://summitwellness.com.np/#organization"
+          },
+          "isPartOf": {
+            "@id": "https://summitwellness.com.np/#website"
+          },
+          "primaryImageOfPage": {
+            "@id": "https://summitwellness.com.np/wp-content/uploads/2020/09/Relaxed-1.svg"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://summitwellness.com.np/#author",
+          "name": "Admin",
+          "image": {
+            "@type": "ImageObject",
+            "@id": "https://secure.gravatar.com/avatar/7ecc32c9a153c81c6df8f9e92354bd78?s=96&amp;d=mm&amp;r=g",
+            "url": "https://secure.gravatar.com/avatar/7ecc32c9a153c81c6df8f9e92354bd78?s=96&amp;d=mm&amp;r=g",
+            "caption": "Admin",
+            "inLanguage": "en-US"
+          },
+          "sameAs": [
+            "https://summitwellness.com.np/"
+          ],
+          "worksFor": {
+            "@id": "https://summitwellness.com.np/#organization"
+          }
+        },
+        {
+          "@type": "Article",
+          "headline": "Summit Wellness - Best Spa and Massage Service in Kathmandu",
+          "keywords": "summit wellness,summit wellness spa in kathmandu,best spa and massage center,spa and massage in kathmandu",
+          "datePublished": "2020-09-14T12:28:04+05:45",
+          "dateModified": "2025-07-02T14:38:36+05:45",
+          "author": {
+            "@id": "https://summitwellness.com.np/#author",
+            "name": "Admin"
+          },
+          "publisher": {
+            "@id": "https://summitwellness.com.np/#organization"
+          },
+          "description": "We Summit Wellness located at Kathmandu provide you the best spa and massage services. Experience serene, tranquil and harmonious atmosphere in summit wellness",
+          "name": "Summit Wellness - Best Spa and Massage Service in Kathmandu",
+          "@id": "https://summitwellness.com.np/#richSnippet",
+          "isPartOf": {
+            "@id": "https://summitwellness.com.np/#webpage"
+          },
+          "image": {
+            "@id": "https://summitwellness.com.np/wp-content/uploads/2020/09/Relaxed-1.svg"
+          },
+          "inLanguage": "en-US",
+          "mainEntityOfPage": {
+            "@id": "https://summitwellness.com.np/#webpage"
+          }
+        }
+      ]
+    }
+  ]
+}

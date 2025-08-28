@@ -1,0 +1,240 @@
+{
+  "name": "Ayurveda Health Home",
+  "url": "https://ayurveda.com.np/",
+  "page_title": "Ayurveda Health Home - #1 Best Ayurveda & Panchakarma Center",
+  "meta_description": "Experience the benefits of Ayurvedic treatments, therapies, & Panchakarma retreats for wellness, detox, spa, massage, & healing rituals at our center.",
+  "scripts": [
+    "https://cdn.gtranslate.net/widgets/latest/float.js?ver=2c5cb2930b562b1c4aac0f0748d80ffb",
+    "https://cdn.gtranslate.net/widgets/latest/float.js?ver=2c5cb2930b562b1c4aac0f0748d80ffb"
+  ],
+  "api_endpoints": [],
+  "data_sources": [
+    {
+      "variable": "s",
+      "data_preview": "{fireOnAttributesModification:!1,onceOnly:!1,existing:!1}"
+    },
+    {
+      "variable": "t",
+      "data_preview": "{attributes:!1,childList:!0,subtree:!0}"
+    },
+    {
+      "variable": "_googlesitekitConsentCategoryMap",
+      "data_preview": "{\"statistics\":[\"analytics_storage\"],\"marketing\":[\"ad_storage\",\"ad_user_data\",\"ad_personalization\"],\"functional\":[\"functionality_storage\",\"security_storage\"],\"preferences\":[\"personalization_storage\"]}"
+    },
+    {
+      "variable": "_googlesitekitConsents",
+      "data_preview": "{\"ad_personalization\":\"denied\",\"ad_storage\":\"denied\",\"ad_user_data\":\"denied\",\"analytics_storage\":\"denied\",\"functionality_storage\":\"denied\",\"security_storage\":\"denied\",\"personalization_storage\":\"denied..."
+    },
+    {
+      "variable": "eio_lazy_vars",
+      "data_preview": "{\"exactdn_domain\":\"\",\"skip_autoscale\":0,\"threshold\":0,\"use_dpr\":1}"
+    },
+    {
+      "variable": "wpcf7",
+      "data_preview": "{\"api\":{\"root\":\"https:\\/\\/ayurveda.com.np\\/wp-json\\/\",\"namespace\":\"contact-form-7\\/v1\"}"
+    },
+    {
+      "variable": "kadenceConfig",
+      "data_preview": "{\"screenReader\":{\"expand\":\"Child menu\",\"expandOf\":\"Child menu of\",\"collapse\":\"Child menu\",\"collapseOf\":\"Child menu of\"}"
+    },
+    {
+      "variable": "wpcf7cf_global_settings",
+      "data_preview": "{\"ajaxurl\":\"https:\\/\\/ayurveda.com.np\\/wp-admin\\/admin-ajax.php\"}"
+    },
+    {
+      "variable": "wpcf7_recaptcha",
+      "data_preview": "{\"sitekey\":\"6LdpOTsgAAAAANofqKt5lO3sRkQ5nhy6t0AbAetu\",\"actions\":{\"homepage\":\"homepage\",\"contactform\":\"contactform\"}"
+    },
+    {
+      "variable": "localize",
+      "data_preview": "{\"ajaxurl\":\"https:\\/\\/ayurveda.com.np\\/wp-admin\\/admin-ajax.php\",\"nonce\":\"76497773f1\",\"i18n\":{\"added\":\"Added \",\"compare\":\"Compare\",\"loading\":\"Loading...\"}"
+    },
+    {
+      "variable": "pwaforwp_js_obj",
+      "data_preview": "{\"ajax_url\":\"https:\\/\\/ayurveda.com.np\\/wp-admin\\/admin-ajax.php\",\"pwa_ms_prefix\":\"\",\"pwa_home_url\":\"https:\\/\\/ayurveda.com.np\\/\",\"loader_desktop\":\"0\",\"loader_mobile\":\"0\",\"loader_admin\":\"0\",\"user_admi..."
+    },
+    {
+      "variable": "pwaforwp_download_js_obj",
+      "data_preview": "{\"force_rememberme\":\"0\"}"
+    },
+    {
+      "variable": "HappyLocalize",
+      "data_preview": "{\"ajax_url\":\"https:\\/\\/ayurveda.com.np\\/wp-admin\\/admin-ajax.php\",\"nonce\":\"60d74af38d\",\"pdf_js_lib\":\"https:\\/\\/ayurveda.com.np\\/wp-content\\/plugins\\/happy-elementor-addons\\/assets\\/vendor\\/pdfjs\\/lib\"..."
+    },
+    {
+      "variable": "HappyProLocalize",
+      "data_preview": "{\"ajax_url\":\"https:\\/\\/ayurveda.com.np\\/wp-admin\\/admin-ajax.php\",\"nonce\":\"65e4c9116a\"}"
+    },
+    {
+      "variable": "consent_api",
+      "data_preview": "{\"consent_type\":\"\",\"waitfor_consent_hook\":\"\",\"cookie_expiration\":\"30\",\"cookie_prefix\":\"wp_consent\"}"
+    },
+    {
+      "variable": "ElementorProFrontendConfig",
+      "data_preview": "{\"ajaxurl\":\"https:\\/\\/ayurveda.com.np\\/wp-admin\\/admin-ajax.php\",\"nonce\":\"6cbc8035ca\",\"urls\":{\"assets\":\"https:\\/\\/ayurveda.com.np\\/wp-content\\/plugins\\/elementor-pro\\/assets\\/\",\"rest\":\"https:\\/\\/ayurv..."
+    },
+    {
+      "variable": "elementorFrontendConfig",
+      "data_preview": "{\"environmentMode\":{\"edit\":!1,\"wpPreview\":!1,\"isScriptDebug\":!1}"
+    }
+  ],
+  "forms": [],
+  "ajax_indicators": [
+    "ajax",
+    "fetch"
+  ],
+  "structured_data": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Place",
+          "@id": "https://ayurveda.com.np/#place",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Tarakeshwor-3, Dadagaun Tokha – 07, Dhapasi Tilingatar",
+            "addressLocality": "Kathmandu",
+            "addressRegion": "Bagmati",
+            "postalCode": "44600",
+            "addressCountry": "NP"
+          }
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://ayurveda.com.np/#organization",
+          "name": "Ayurveda Health Home",
+          "url": "https://ayurveda.com.np",
+          "sameAs": [
+            "https://www.facebook.com/AyurvedaHealthHome.Nepal",
+            "https://twitter.com/ayurveda_hh",
+            "https://www.tiktok.com/@ayurveda_health_home",
+            "https://www.youtube.com/channel/UC7sY28Fv1xbt5wirY-7_kPg",
+            "https://www.instagram.com/ayurvedahealthhome_2001/"
+          ],
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Tarakeshwor-3, Dadagaun Tokha – 07, Dhapasi Tilingatar",
+            "addressLocality": "Kathmandu",
+            "addressRegion": "Bagmati",
+            "postalCode": "44600",
+            "addressCountry": "NP"
+          },
+          "logo": {
+            "@type": "ImageObject",
+            "@id": "https://ayurveda.com.np/#logo",
+            "url": "https://ayurveda.com.np/wp-content/uploads/2022/05/logo-ayurveda-e1654001350875.png",
+            "contentUrl": "https://ayurveda.com.np/wp-content/uploads/2022/05/logo-ayurveda-e1654001350875.png",
+            "caption": "Ayurveda Health Home",
+            "inLanguage": "en-US",
+            "width": "1460",
+            "height": "620"
+          },
+          "contactPoint": [
+            {
+              "@type": "ContactPoint",
+              "telephone": "9802304441",
+              "contactType": "customer support"
+            },
+            {
+              "@type": "ContactPoint",
+              "telephone": "9802304442",
+              "contactType": "customer support"
+            }
+          ],
+          "location": {
+            "@id": "https://ayurveda.com.np/#place"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://ayurveda.com.np/#website",
+          "url": "https://ayurveda.com.np",
+          "name": "Ayurveda Health Home",
+          "alternateName": "Ayurveda &amp; Panchakarma centre in Nepal.",
+          "publisher": {
+            "@id": "https://ayurveda.com.np/#organization"
+          },
+          "inLanguage": "en-US",
+          "potentialAction": {
+            "@type": "SearchAction",
+            "target": "https://ayurveda.com.np/?s={search_term_string}",
+            "query-input": "required name=search_term_string"
+          }
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://ayurveda.com.np/wp-content/uploads/2022/10/SZ.jpg",
+          "url": "https://ayurveda.com.np/wp-content/uploads/2022/10/SZ.jpg",
+          "width": "1920",
+          "height": "1280",
+          "caption": "Panchakarma",
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://ayurveda.com.np/#webpage",
+          "url": "https://ayurveda.com.np/",
+          "name": "Ayurveda Health Home - #1 Best Ayurveda &amp; Panchakarma Center",
+          "datePublished": "2020-12-09T09:54:48+05:45",
+          "dateModified": "2025-04-29T19:07:10+05:45",
+          "about": {
+            "@id": "https://ayurveda.com.np/#organization"
+          },
+          "isPartOf": {
+            "@id": "https://ayurveda.com.np/#website"
+          },
+          "primaryImageOfPage": {
+            "@id": "https://ayurveda.com.np/wp-content/uploads/2022/10/SZ.jpg"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://ayurveda.com.np/author/aah/",
+          "name": "Ayurveda Health Home",
+          "url": "https://ayurveda.com.np/author/aah/",
+          "image": {
+            "@type": "ImageObject",
+            "@id": "https://ayurveda.com.np/wp-content/litespeed/avatar/e6800e7b63803b2192d49d96622d0684.jpg?ver=1752013534",
+            "url": "https://ayurveda.com.np/wp-content/litespeed/avatar/e6800e7b63803b2192d49d96622d0684.jpg?ver=1752013534",
+            "caption": "Ayurveda Health Home",
+            "inLanguage": "en-US"
+          },
+          "sameAs": [
+            "https://ayurveda.webserving.biz"
+          ],
+          "worksFor": {
+            "@id": "https://ayurveda.com.np/#organization"
+          }
+        },
+        {
+          "@type": "Article",
+          "headline": "Ayurveda Health Home - #1 Best Ayurveda &amp; Panchakarma Center",
+          "keywords": "Ayurveda Health Home, Ayurvedic therapies, Panchakarma therapy, Panchakarma retreat, Ayurvedic wellness",
+          "datePublished": "2020-12-09T09:54:48+05:45",
+          "dateModified": "2025-04-29T19:07:10+05:45",
+          "author": {
+            "@id": "https://ayurveda.com.np/author/aah/",
+            "name": "Ayurveda Health Home"
+          },
+          "publisher": {
+            "@id": "https://ayurveda.com.np/#organization"
+          },
+          "description": "Experience the benefits of Ayurvedic treatments, therapies, &amp; Panchakarma retreats for wellness, detox, spa, massage, &amp; healing rituals at our center.",
+          "name": "Ayurveda Health Home - #1 Best Ayurveda &amp; Panchakarma Center",
+          "@id": "https://ayurveda.com.np/#richSnippet",
+          "isPartOf": {
+            "@id": "https://ayurveda.com.np/#webpage"
+          },
+          "image": {
+            "@id": "https://ayurveda.com.np/wp-content/uploads/2022/10/SZ.jpg"
+          },
+          "inLanguage": "en-US",
+          "mainEntityOfPage": {
+            "@id": "https://ayurveda.com.np/#webpage"
+          }
+        }
+      ]
+    }
+  ]
+}
